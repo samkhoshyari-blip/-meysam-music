@@ -2,203 +2,103 @@
 <!DOCTYPE html>
 <html lang="fa" dir="rtl">
 <head>
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>موسیقی میثم | MAYSAM MUSIC</title>
+  <meta name="description" content="موسیقی میثم، آهنگ‌های زیبا و موسیقی اصیل لَک">
 
-<title>موسیقی میثم | MAYSAM MUSIC</title>
-<meta name="description" content="موسیقی میثم؛ خانه آهنگ‌ها و نغمه‌های اصیل لَک">
+  <style>
+    * { box-sizing: border-box; }
 
-<style>
-* {
-  margin: 0;
-  padding: 0;
-  box-sizing: border-box;
-}
+    body {
+      margin: 0;
+      font-family: Tahoma, sans-serif;
+      background: #17120e;
+      color: #f5e6c8;
+      line-height: 2;
+    }
 
-html {
-  scroll-behavior: smooth;
-}
+    header {
+      text-align: center;
+      padding: 38px 15px;
+      background: linear-gradient(135deg, #392719, #100d0a);
+      border-bottom: 2px solid #c69b45;
+    }
 
-body {
-  font-family: Tahoma, sans-serif;
-  background: #100e0b;
-  color: #f5ead5;
-  line-height: 2;
-}
+    header h1 {
+      color: #e6bd68;
+      font-size: 32px;
+      margin: 0;
+    }
 
-header {
-  padding: 65px 20px;
-  text-align: center;
-  background:
-    radial-gradient(ellipse at top, #59401f 0%, transparent 65%),
-    linear-gradient(135deg, #21170e, #0d0b09);
-  border-bottom: 2px solid #c99b4b;
-}
+    nav {
+      text-align: center;
+      padding: 14px;
+      background: #241910;
+    }
 
-.logo {
-  color: #f3cb78;
-  font-size: 34px;
-  font-weight: bold;
-  letter-spacing: 1px;
-}
+    nav a {
+      color: #e6bd68;
+      text-decoration: none;
+      margin: 0 12px;
+    }
 
-.subtitle {
-  color: #d7c29c;
-  margin-top: 10px;
-  font-size: 15px;
-}
+    main {
+      max-width: 850px;
+      margin: auto;
+      padding: 25px 16px;
+    }
 
-.brand {
-  color: #c99b4b;
-  letter-spacing: 5px;
-  margin-top: 8px;
-  font-size: 13px;
-}
+    h2 {
+      color: #e6bd68;
+      border-bottom: 1px solid #80602e;
+      padding-bottom: 8px;
+    }
 
-nav {
-  background: #21180f;
-  padding: 15px;
-  text-align: center;
-  position: sticky;
-  top: 0;
-  z-index: 10;
-  border-bottom: 1px solid #57401f;
-}
+    .music-card {
+      background: #2a1e15;
+      border: 1px solid #80602e;
+      border-radius: 15px;
+      padding: 18px;
+      margin: 20px 0;
+      text-align: center;
+    }
 
-nav a {
-  color: #f3cb78;
-  text-decoration: none;
-  margin: 0 15px;
-  font-size: 14px;
-}
+    .music-card h3 {
+      color: #f2d18a;
+      font-size: 21px;
+    }
 
-nav a:hover {
-  color: white;
-}
+    .cover {
+      width: 100%;
+      max-width: 300px;
+      height: 220px;
+      object-fit: cover;
+      border-radius: 12px;
+      border: 2px solid #c69b45;
+    }
 
-.container {
-  width: 92%;
-  max-width: 1000px;
-  margin: auto;
-  padding: 35px 0;
-}
+    audio {
+      width: 100%;
+      margin-top: 12px;
+    }
 
-.welcome {
-  text-align: center;
-  padding: 35px 20px;
-  background: linear-gradient(135deg, #251b11, #17120d);
-  border: 1px solid #70542d;
-  border-radius: 20px;
-  margin-bottom: 45px;
-}
-
-.welcome h2 {
-  color: #f3cb78;
-  margin-bottom: 12px;
-}
-
-.section-title {
-  color: #f3cb78;
-  font-size: 25px;
-  text-align: center;
-  margin-bottom: 25px;
-}
-
-.music-grid {
-  display: grid;
-  grid-template-columns: repeat(auto-fit, minmax(230px, 1fr));
-  gap: 22px;
-}
-
-.music-card {
-  background: linear-gradient(145deg, #2b2117, #19130e);
-  border: 1px solid #70542d;
-  border-radius: 18px;
-  padding: 18px;
-  text-align: center;
-  transition: 0.3s;
-  overflow: hidden;
-}
-
-.music-card:hover {
-  transform: translateY(-5px);
-  border-color: #e2b75e;
-  box-shadow: 0 10px 25px #0008;
-}
-
-.cover {
-  width: 100%;
-  aspect-ratio: 1 / 1;
-  object-fit: cover;
-  border-radius: 13px;
-  background: #49351e;
-  border: 1px solid #c99b4b;
-}
-
-.music-card h3 {
-  color: #f3cb78;
-  font-size: 19px;
-  margin: 12px 0;
-}
-
-.track-number {
-  color: #bca27b;
-  font-size: 12px;
-}
-
-audio {
-  width: 100%;
-  margin-top: 12px;
-  height: 42px;
-}
-
-.about {
-  margin-top: 55px;
-  padding: 30px;
-  text-align: center;
-  background: #21180f;
-  border: 1px solid #70542d;
-  border-radius: 18px;
-}
-
-.about h2 {
-  color: #f3cb78;
-  margin-bottom: 12px;
-}
-
-footer {
-  margin-top: 50px;
-  text-align: center;
-  padding: 25px;
-  background: #090806;
-  color: #bda77f;
-  border-top: 1px solid #70542d;
-  font-size: 13px;
-}
-
-@media (max-width: 500px) {
-  .logo {
-    font-size: 27px;
-  }
-
-  nav a {
-    margin: 0 8px;
-    font-size: 12px;
-  }
-
-  .container {
-    width: 94%;
-  }
-}
-</style>
+    footer {
+      text-align: center;
+      padding: 22px;
+      background: #100d0a;
+      color: #cbb58e;
+      border-top: 1px solid #80602e;
+    }
+  </style>
 </head>
 
 <body>
 
 <header>
-  <div class="logo">🎵 موسیقی میثم 🎵</div>
-  <div class="subtitle">صدای اصالت، فرهنگ و نغمه‌های لَک</div>
-  <div class="brand">MAYSAM MUSIC</div>
+  <h1>🎵 موسیقی میثم 🎵</h1>
+  <p>صدای اصالت، فرهنگ و موسیقی لَک</p>
+  <p>MAYSAM MUSIC</p>
 </header>
 
 <nav>
@@ -207,84 +107,73 @@ footer {
   <a href="#about">درباره ما</a>
 </nav>
 
-<main class="container">
+<main>
 
-  <section class="welcome" id="home">
-    <h2>به دنیای موسیقی میثم خوش آمدید</h2>
+  <section id="home">
+    <h2>به موسیقی میثم خوش آمدید</h2>
     <p>
-      اینجا جایی برای شنیدن آهنگ‌های زیبا،
-      نغمه‌های دلنشین و موسیقی اصیل لَک است.
+      اینجا خانه نغمه‌ها و آهنگ‌های زیبای موسیقی میثم است.
+      با ما همراه باشید و از شنیدن موسیقی لذت ببرید.
     </p>
   </section>
 
   <section id="songs">
-    <h2 class="section-title">✦ مجموعه آهنگ‌های میثم ✦</h2>
+    <h2>🎶 آهنگ‌های میثم</h2>
 
-    <div class="music-grid">
-
-      <article class="music-card">
-        <img class="cover" src="cover1.jpg" alt="کاور آهنگ بانو">
-        <div class="track-number">آهنگ شماره ۱</div>
-        <h3>بانو</h3>
-        <audio controls preload="none">
-          <source src="song1.mp3" type="audio/mpeg">
-          مرورگر شما از پخش صدا پشتیبانی نمی‌کند.
-        </audio>
-      </article>
-
-      <article class="music-card">
-        <img class="cover" src="cover2.jpg" alt="کاور آهنگ حاکم کوت">
-        <div class="track-number">آهنگ شماره ۲</div>
-        <h3>حاکم کوت</h3>
-        <audio controls preload="none">
-          <source src="song2.mp3" type="audio/mpeg">
-        </audio>
-      </article>
-
-      <article class="music-card">
-        <img class="cover" src="cover3.jpg" alt="کاور آهنگ نازک نارنجی">
-        <div class="track-number">آهنگ شماره ۳</div>
-        <h3>نازک نارنجی</h3>
-        <audio controls preload="none">
-          <source src="song3.mp3" type="audio/mpeg">
-        </audio>
-      </article>
-
-      <article class="music-card">
-        <img class="cover" src="cover4.jpg" alt="کاور آهنگ قاضی">
-        <div class="track-number">آهنگ شماره ۴</div>
-        <h3>آهنگ قاضی</h3>
-        <audio controls preload="none">
-          <source src="song4.mp3" type="audio/mpeg">
-        </audio>
-      </article>
-
-      <article class="music-card">
-        <img class="cover" src="cover5.jpg" alt="کاور آهنگ کاچاق چی">
-        <div class="track-number">آهنگ شماره ۵</div>
-        <h3>کاچاق چی</h3>
-        <audio controls preload="none">
-          <source src="song5.mp3" type="audio/mpeg">
-        </audio>
-      </article>
-
+    <div class="music-card">
+      <h3>۱. بانو</h3>
+      <img class="cover" src="cover1.jpg" alt="عکس آهنگ بانو">
+      <audio controls>
+        <source src="song1.mp3" type="audio/mpeg">
+      </audio>
     </div>
+
+    <div class="music-card">
+      <h3>۲. حاکم کوت</h3>
+      <img class="cover" src="cover2.jpg" alt="عکس آهنگ حاکم کوت">
+      <audio controls>
+        <source src="song2.mp3" type="audio/mpeg">
+      </audio>
+    </div>
+
+    <div class="music-card">
+      <h3>۳. نازک نارنجی</h3>
+      <img class="cover" src="cover3.jpg" alt="عکس آهنگ نازک نارنجی">
+      <audio controls>
+        <source src="song3.mp3" type="audio/mpeg">
+      </audio>
+    </div>
+
+    <div class="music-card">
+      <h3>۴. آهنگ قاضی</h3>
+      <img class="cover" src="cover4.jpg" alt="عکس آهنگ قاضی">
+      <audio controls>
+        <source src="song4.mp3" type="audio/mpeg">
+      </audio>
+    </div>
+
+    <div class="music-card">
+      <h3>۵. کاچاق چی</h3>
+      <img class="cover" src="cover5.jpg" alt="عکس آهنگ کاچاق چی">
+      <audio controls>
+        <source src="song5.mp3" type="audio/mpeg">
+      </audio>
+    </div>
+
   </section>
 
-  <section class="about" id="about">
+  <section id="about">
     <h2>درباره موسیقی میثم</h2>
     <p>
-      موسیقی میثم با هدف معرفی آهنگ‌ها و نغمه‌های زیبا
-      و حفظ زیبایی‌های موسیقی لَک ساخته شده است.
+      موسیقی میثم فضایی برای معرفی آهنگ‌ها،
+      نغمه‌های زیبا و موسیقی اصیل لَک است.
     </p>
-    <p>MAYSAM MUSIC 🎶</p>
   </section>
 
 </main>
 
 <footer>
-  <p>© 2026 موسیقی میثم | MAYSAM MUSIC</p>
-  <p>تمام حقوق محفوظ است.</p>
+  <p>© موسیقی میثم | MAYSAM MUSIC</p>
 </footer>
 
 </body>
