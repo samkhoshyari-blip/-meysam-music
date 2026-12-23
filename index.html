@@ -4,11 +4,12 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>موسیقی میثم | موسیقی اصیل لَک</title>
-  <meta name="description" content="موسیقی میثم، شنیدن آهنگ‌های زیبا و موسیقی اصیل لَک">
-  <meta name="theme-color" content="#17120e">
+  <title>موسیقی میثم | MAYSAM MUSIC</title>
+  <meta name="description" content="موسیقی میثم، آهنگ‌های زیبا و موسیقی اصیل لَک">
+
   <style>
     * { box-sizing: border-box; }
+
     body {
       margin: 0;
       font-family: Tahoma, sans-serif;
@@ -16,48 +17,72 @@
       color: #f5e6c8;
       line-height: 2;
     }
+
     header {
       text-align: center;
-      padding: 35px 15px;
-      background: linear-gradient(135deg, #302016, #100d0a);
+      padding: 38px 15px;
+      background: linear-gradient(135deg, #392719, #100d0a);
       border-bottom: 2px solid #c69b45;
     }
+
     header h1 {
       color: #e6bd68;
-      font-size: 30px;
+      font-size: 32px;
       margin: 0;
     }
-    header p { color: #d7c3a0; }
+
     nav {
       text-align: center;
       padding: 14px;
       background: #241910;
     }
+
     nav a {
       color: #e6bd68;
       text-decoration: none;
-      margin: 0 15px;
+      margin: 0 12px;
     }
+
     main {
       max-width: 850px;
       margin: auto;
       padding: 25px 16px;
     }
-    section { margin-bottom: 35px; }
+
     h2 {
       color: #e6bd68;
       border-bottom: 1px solid #80602e;
       padding-bottom: 8px;
     }
+
     .music-card {
       background: #2a1e15;
       border: 1px solid #80602e;
-      border-radius: 12px;
+      border-radius: 15px;
       padding: 18px;
-      margin: 15px 0;
+      margin: 20px 0;
+      text-align: center;
     }
-    .music-card h3 { color: #f2d18a; }
-    audio { width: 100%; }
+
+    .music-card h3 {
+      color: #f2d18a;
+      font-size: 21px;
+    }
+
+    .cover {
+      width: 100%;
+      max-width: 300px;
+      height: 220px;
+      object-fit: cover;
+      border-radius: 12px;
+      border: 2px solid #c69b45;
+    }
+
+    audio {
+      width: 100%;
+      margin-top: 12px;
+    }
+
     footer {
       text-align: center;
       padding: 22px;
@@ -67,11 +92,13 @@
     }
   </style>
 </head>
+
 <body>
 
 <header>
   <h1>🎵 موسیقی میثم 🎵</h1>
   <p>صدای اصالت، فرهنگ و موسیقی لَک</p>
+  <p>MAYSAM MUSIC</p>
 </header>
 
 <nav>
@@ -81,42 +108,55 @@
 </nav>
 
 <main>
+
   <section id="home">
     <h2>به موسیقی میثم خوش آمدید</h2>
     <p>
-      اینجا خانهٔ موسیقی و نغمه‌های زیباست.
-      با ما همراه باشید و از شنیدن آهنگ‌ها لذت ببرید.
+      اینجا خانه نغمه‌ها و آهنگ‌های زیبای موسیقی میثم است.
+      با ما همراه باشید و از شنیدن موسیقی لذت ببرید.
     </p>
   </section>
 
   <section id="songs">
-    <h2>🎶 آهنگ‌های من</h2>
+    <h2>🎶 آهنگ‌های میثم</h2>
 
     <div class="music-card">
       <h3>۱. بانو</h3>
+      <img class="cover" src="cover1.jpg" alt="عکس آهنگ بانو">
       <audio controls>
         <source src="song1.mp3" type="audio/mpeg">
       </audio>
     </div>
 
     <div class="music-card">
-      <h3>۲. آهنگ شماره ۲</h3>
+      <h3>۲. حاکم کوت</h3>
+      <img class="cover" src="cover2.jpg" alt="عکس آهنگ حاکم کوت">
       <audio controls>
         <source src="song2.mp3" type="audio/mpeg">
       </audio>
     </div>
 
     <div class="music-card">
-      <h3>۳. آهنگ شماره ۳</h3>
+      <h3>۳. نازک نارنجی</h3>
+      <img class="cover" src="cover3.jpg" alt="عکس آهنگ نازک نارنجی">
       <audio controls>
         <source src="song3.mp3" type="audio/mpeg">
       </audio>
     </div>
 
     <div class="music-card">
-      <h3>۴. آهنگ شماره ۴</h3>
+      <h3>۴. آهنگ قاضی</h3>
+      <img class="cover" src="cover4.jpg" alt="عکس آهنگ قاضی">
       <audio controls>
         <source src="song4.mp3" type="audio/mpeg">
+      </audio>
+    </div>
+
+    <div class="music-card">
+      <h3>۵. کاچاق چی</h3>
+      <img class="cover" src="cover5.jpg" alt="عکس آهنگ کاچاق چی">
+      <audio controls>
+        <source src="song5.mp3" type="audio/mpeg">
       </audio>
     </div>
 
@@ -129,10 +169,11 @@
       نغمه‌های زیبا و موسیقی اصیل لَک است.
     </p>
   </section>
+
 </main>
 
 <footer>
-  <p>© موسیقی میثم - تمام حقوق محفوظ است</p>
+  <p>© موسیقی میثم | MAYSAM MUSIC</p>
 </footer>
 
 </body>
