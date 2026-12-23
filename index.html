@@ -5,19 +5,18 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <meta name="theme-color" content="#172b2a">
-<meta name="description" content="وب‌سایت رسمی میثم مردانی؛ موسیقی و هنر با الهام از فرهنگ لَک">
-<title>میثم مردانی | صدای ریشه‌ها</title>
+<meta name="description" content="وب‌سایت رسمی میثم مردانی؛ موسیقی، هنر و آثار منتخب">
+<title>میثم مردانی | وب‌سایت رسمی</title>
 
 <style>
 :root{
-  --dark:#142725;
-  --dark2:#1d3733;
-  --panel:#25413b;
+  --dark:#172b2a;
+  --dark2:#203b38;
   --cream:#f3ead8;
   --gold:#c9a76a;
-  --teal:#71988a;
+  --teal:#638d82;
   --muted:#b9b5a7;
-  --line:rgba(201,167,106,.27);
+  --line:rgba(201,167,106,.25);
 }
 *{box-sizing:border-box}
 html{scroll-behavior:smooth}
@@ -33,47 +32,44 @@ button{font:inherit}
 .container{width:min(1160px,91%);margin:auto}
 .top-line{
   height:5px;
-  background:linear-gradient(90deg,#71988a,#c9a76a,#9b7052,#71988a);
+  background:linear-gradient(90deg,#638d82,#c9a76a,#9b7052,#638d82);
 }
 header{
   position:sticky;top:0;z-index:50;
-  background:rgba(20,39,37,.96);
-  backdrop-filter:blur(15px);
+  background:rgba(23,43,42,.95);
+  backdrop-filter:blur(14px);
   border-bottom:1px solid var(--line);
 }
 .nav{
-  min-height:78px;
+  min-height:76px;
   display:flex;align-items:center;
   justify-content:space-between;gap:20px;
 }
 .brand{
-  display:flex;align-items:center;gap:13px;
+  display:flex;align-items:center;gap:12px;
   color:var(--gold);font-size:20px;font-weight:bold;
 }
 .brand-mark{
-  width:44px;height:44px;
-  display:grid;place-items:center;
-  border:1px solid var(--gold);
-  transform:rotate(45deg);
+  width:43px;height:43px;display:grid;place-items:center;
+  border:1px solid var(--gold);transform:rotate(45deg);
 }
 .brand-mark span{transform:rotate(-45deg)}
-.nav-links{display:flex;gap:27px;color:var(--muted);font-size:14px}
+.nav-links{display:flex;gap:25px;color:var(--muted);font-size:14px}
 .nav-links a:hover{color:var(--gold)}
 .hero{
   min-height:620px;display:flex;align-items:center;
   position:relative;overflow:hidden;
   background:
-    radial-gradient(ellipse at 15% 50%,rgba(99,141,130,.2),transparent 50%),
-    linear-gradient(135deg,#142725,#203b36);
+    radial-gradient(ellipse at 15% 50%,rgba(99,141,130,.22),transparent 50%),
+    linear-gradient(135deg,#172b2a,#203b38);
 }
-.hero::before,.hero::after{
-  content:"";position:absolute;
-  width:320px;height:320px;
-  border:1px solid rgba(201,167,106,.2);
+.hero:before,.hero:after{
+  content:"";position:absolute;width:310px;height:310px;
+  border:1px solid rgba(201,167,106,.22);
   transform:rotate(45deg);pointer-events:none;
 }
-.hero::before{left:-150px;top:40px}
-.hero::after{left:-90px;top:100px}
+.hero:before{left:-150px;top:40px}
+.hero:after{left:-90px;top:100px}
 .hero-content{position:relative;z-index:1;max-width:760px;padding:90px 0}
 .eyebrow{color:var(--gold);letter-spacing:3px;font-size:13px}
 h1{font-size:clamp(43px,8vw,86px);line-height:1.35;margin:12px 0;font-weight:900}
@@ -100,20 +96,18 @@ section{padding:85px 0}
 .music-section{background:#1b3230}
 .music-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:22px}
 .song-card{
-  background:var(--panel);border:1px solid var(--line);
+  background:#243d39;border:1px solid var(--line);
   padding:14px;transition:.3s;
 }
 .song-card:hover{transform:translateY(-6px);border-color:var(--gold)}
 .cover{
   position:relative;aspect-ratio:1/1;overflow:hidden;
+  background:radial-gradient(circle,#638d82,#203b38 65%,#172b2a);
   display:grid;place-items:center;
-  background:radial-gradient(circle,#71988a,#203b38 65%,#142725);
 }
 .cover:before,.cover:after{
-  content:"";position:absolute;
-  width:65%;height:65%;
-  border:1px solid rgba(201,167,106,.5);
-  transform:rotate(45deg);
+  content:"";position:absolute;width:65%;height:65%;
+  border:1px solid rgba(201,167,106,.5);transform:rotate(45deg);
 }
 .cover:after{width:48%;height:48%}
 .cover img{
@@ -137,8 +131,25 @@ section{padding:85px 0}
   cursor:pointer;font-size:17px;
 }
 .play-song:hover,.play-song.active{background:var(--gold);color:var(--dark)}
+.featured{
+  margin-top:55px;padding:28px;
+  border:1px solid var(--line);
+  background:rgba(255,255,255,.025);
+  display:grid;grid-template-columns:1fr 1fr;
+  align-items:center;gap:25px;
+}
+.featured h3{font-size:25px;color:var(--gold);margin:0 0 8px}
+.featured p{color:var(--muted);margin:0}
+.featured-symbol{
+  min-height:170px;display:grid;place-items:center;
+  border:1px solid var(--line);
+  background:radial-gradient(circle,rgba(99,141,130,.35),transparent 70%);
+  color:var(--gold);font-size:70px;
+}
 .about-section{
-  background:radial-gradient(ellipse at 90% 50%,rgba(99,141,130,.14),transparent 50%),var(--dark);
+  background:
+    radial-gradient(ellipse at 90% 50%,rgba(99,141,130,.14),transparent 50%),
+    var(--dark);
 }
 .about-content{max-width:800px;margin:auto;text-align:center}
 .about-content p{color:#d1cbbb;font-size:17px}
@@ -152,10 +163,11 @@ section{padding:85px 0}
   gap:18px;margin-top:35px;
 }
 .detail-box{
-  border:1px solid var(--line);
-  padding:22px 15px;text-align:center;
-  background:rgba(255,255,255,.025);
+  border:1px solid var(--line);padding:22px 15px;
+  text-align:center;background:rgba(255,255,255,.025);
+  transition:.25s;
 }
+.detail-box:hover{border-color:var(--gold);transform:translateY(-4px)}
 .detail-box strong{color:var(--gold);display:block;font-size:18px}
 .detail-box span{color:var(--muted);font-size:13px}
 .contact-section{background:#1b3230}
@@ -193,9 +205,10 @@ footer{
 footer strong{color:var(--gold)}
 @media(max-width:760px){
   .nav{flex-direction:column;padding:15px 0}
-  .nav-links{gap:18px;font-size:12px}
+  .nav-links{gap:16px;font-size:12px;flex-wrap:wrap;justify-content:center}
   .hero{min-height:500px}
   .music-grid{grid-template-columns:repeat(2,1fr)}
+  .featured{grid-template-columns:1fr}
   .player-inner{grid-template-columns:1fr auto;gap:8px}
   .progress-area{grid-column:1/-1;grid-row:2}
   .details-grid{grid-template-columns:1fr}
@@ -221,6 +234,7 @@ footer strong{color:var(--gold)}
     <nav class="nav-links">
       <a href="#home">خانه</a>
       <a href="#music">آهنگ‌ها</a>
+      <a href="#featured">اثر منتخب</a>
       <a href="#about">درباره هنرمند</a>
       <a href="#contact">ارتباط</a>
     </nav>
@@ -251,7 +265,19 @@ footer strong{color:var(--gold)}
       <p>آهنگ مورد علاقه‌ات را انتخاب کن و گوش بسپار.</p>
       <div class="ornament">✦</div>
     </div>
+
     <div class="music-grid" id="musicGrid"></div>
+
+    <div class="featured" id="featured">
+      <div>
+        <small style="color:var(--gold)">SELECTED MUSIC</small>
+        <h3>موسیقی منتخب</h3>
+        <p>یکی از آثار میثم مردانی را انتخاب کن و از شنیدن آن لذت ببر.</p>
+        <br>
+        <a class="main-button" href="#music">مشاهده همه آهنگ‌ها</a>
+      </div>
+      <div class="featured-symbol">✦ ♢ ✦</div>
+    </div>
   </div>
 </section>
 
@@ -337,11 +363,11 @@ footer strong{color:var(--gold)}
 
 <script>
 const songs=[
-  {title:"بانو",file:"song1.mp3",cover:"cover1.jpg"},
-  {title:"حاکم کوت",file:"song2.mp3",cover:"cover2.jpg"},
-  {title:"نازک نارنجی",file:"song3.mp3",cover:"cover3.jpg"},
-  {title:"آهنگ قاضی",file:"song4.mp3",cover:"cover4.jpg"},
-  {title:"کاچاق چی",file:"song5.mp3",cover:"cover5.jpg"}
+ {title:"بانو",file:"song1.mp3",cover:"cover1.jpg"},
+ {title:"حاکم کوت",file:"song2.mp3",cover:"cover2.jpg"},
+ {title:"نازک نارنجی",file:"song3.mp3",cover:"cover3.jpg"},
+ {title:"آهنگ قاضی",file:"song4.mp3",cover:"cover4.jpg"},
+ {title:"کاچاق چی",file:"song5.mp3",cover:"cover5.jpg"}
 ];
 
 const grid=document.getElementById("musicGrid");
@@ -354,110 +380,118 @@ const duration=document.getElementById("duration");
 let currentIndex=-1;
 
 function renderSongs(){
-  grid.innerHTML=songs.map((song,index)=>`
-    <article class="song-card">
-      <div class="cover">
-        <div class="cover-art">
-          <div class="symbol">✦</div>
-          <strong>${song.title}</strong>
-          <small>میثم مردانی</small>
-        </div>
-        <img src="${song.cover}" alt="جلد آهنگ ${song.title}"
-          onerror="this.style.display='none'">
-      </div>
-      <div class="song-info">
-        <div>
-          <h3>${song.title}</h3>
-          <p>اثر میثم مردانی</p>
-        </div>
-        <button class="play-song" data-index="${index}"
-          aria-label="پخش ${song.title}">▶</button>
-      </div>
-    </article>
-  `).join("");
+ grid.innerHTML=songs.map((song,index)=>`
+  <article class="song-card">
+   <div class="cover">
+    <div class="cover-art">
+     <div class="symbol">✦</div>
+     <strong>${song.title}</strong>
+     <small>میثم مردانی</small>
+    </div>
+    <img src="${song.cover}" alt="جلد آهنگ ${song.title}"
+     onerror="this.style.display='none'">
+   </div>
+   <div class="song-info">
+    <div>
+     <h3>${song.title}</h3>
+     <p>اثر میثم مردانی</p>
+    </div>
+    <button class="play-song" data-index="${index}"
+     aria-label="پخش ${song.title}">▶</button>
+   </div>
+  </article>
+ `).join("");
 
-  grid.querySelectorAll(".play-song").forEach(button=>{
-    button.addEventListener("click",()=>{
-      playSong(Number(button.dataset.index));
-    });
+ grid.querySelectorAll(".play-song").forEach(button=>{
+  button.addEventListener("click",()=>{
+   const index=Number(button.dataset.index);
+   if(index===currentIndex&&!audio.paused){
+    audio.pause();
+   }else if(index===currentIndex){
+    audio.play().catch(()=>{});
+   }else{
+    playSong(index);
+   }
+   updateButtons();
   });
+ });
 }
 
 function playSong(index){
-  if(index<0||index>=songs.length)return;
-  currentIndex=index;
-  audio.src=songs[index].file;
-  title.textContent=songs[index].title;
-  progress.value=0;
-  currentTime.textContent="0:00";
-  duration.textContent="0:00";
-  audio.play().then(updateButtons).catch(()=>{
-    updateButtons();
-    alert("فایل آهنگ پیدا نشد یا امکان پخش آن وجود ندارد. نام فایل را بررسی کن.");
-  });
+ if(index<0||index>=songs.length)return;
+ currentIndex=index;
+ audio.src=songs[index].file;
+ title.textContent=songs[index].title;
+ progress.value=0;
+ currentTime.textContent="0:00";
+ duration.textContent="0:00";
+ audio.play().then(updateButtons).catch(()=>{
   updateButtons();
+  alert("فایل آهنگ پیدا نشد یا امکان پخش آن وجود ندارد. نام فایل را بررسی کن.");
+ });
+ updateButtons();
 }
 
 function updateButtons(){
-  playBtn.textContent=audio.paused?"▶":"Ⅱ";
-  document.querySelectorAll(".play-song").forEach((button,index)=>{
-    const active=index===currentIndex&&!audio.paused;
-    button.textContent=active?"Ⅱ":"▶";
-    button.classList.toggle("active",active);
-  });
+ playBtn.textContent=audio.paused?"▶":"Ⅱ";
+ document.querySelectorAll(".play-song").forEach((button,index)=>{
+  const active=index===currentIndex&&!audio.paused;
+  button.textContent=active?"Ⅱ":"▶";
+  button.classList.toggle("active",active);
+ });
 }
 
 playBtn.addEventListener("click",()=>{
-  if(currentIndex===-1){
-    playSong(0);
-  }else if(audio.paused){
-    audio.play().then(updateButtons).catch(updateButtons);
-  }else{
-    audio.pause();
-    updateButtons();
-  }
+ if(currentIndex===-1){
+  playSong(0);
+ }else if(audio.paused){
+  audio.play().then(updateButtons).catch(updateButtons);
+ }else{
+  audio.pause();
+  updateButtons();
+ }
 });
 
 document.getElementById("nextBtn").addEventListener("click",()=>{
-  playSong((currentIndex+1+songs.length)%songs.length);
+ playSong((currentIndex+1+songs.length)%songs.length);
 });
 
 document.getElementById("prevBtn").addEventListener("click",()=>{
-  playSong((currentIndex-1+songs.length)%songs.length);
+ playSong((currentIndex-1+songs.length)%songs.length);
 });
 
 audio.addEventListener("loadedmetadata",()=>{
-  duration.textContent=formatTime(audio.duration);
+ duration.textContent=formatTime(audio.duration);
 });
 
 audio.addEventListener("timeupdate",()=>{
-  if(!Number.isFinite(audio.duration)||audio.duration<=0)return;
-  progress.value=(audio.currentTime/audio.duration)*100;
-  currentTime.textContent=formatTime(audio.currentTime);
+ if(!Number.isFinite(audio.duration)||audio.duration<=0)return;
+ progress.value=(audio.currentTime/audio.duration)*100;
+ currentTime.textContent=formatTime(audio.currentTime);
 });
 
 progress.addEventListener("input",()=>{
-  if(Number.isFinite(audio.duration)&&audio.duration>0){
-    audio.currentTime=(progress.value/100)*audio.duration;
-  }
+ if(Number.isFinite(audio.duration)&&audio.duration>0){
+  audio.currentTime=(progress.value/100)*audio.duration;
+ }
 });
 
 audio.addEventListener("ended",()=>{
-  if(currentIndex<songs.length-1){
-    playSong(currentIndex+1);
-  }else{
-    updateButtons();
-  }
+ if(currentIndex<songs.length-1){
+  playSong(currentIndex+1);
+ }else{
+  updateButtons();
+ }
 });
 
 audio.addEventListener("pause",updateButtons);
 audio.addEventListener("play",updateButtons);
 
 function formatTime(seconds){
-  if(!Number.isFinite(seconds))return "0:00";
-  const mins=Math.floor(seconds/60);
-  const secs=Math.floor(seconds%60);
-  return mins+":"+String(secs).padStart(2,"0");
+ if(!Number.isFinite(seconds))return "0:00";
+ const mins=Math.floor(seconds/60);
+ const secs=Math.floor(seconds%60);
+ return mins+":"+String(secs).padStart(2,"0");
 }
 
 renderSongs();
