@@ -4,481 +4,308 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<meta name="theme-color" content="#101e20">
-<meta name="description" content="وب‌سایت رسمی میثم مردانی؛ موسیقی، هنر و هویت فرهنگی لَک.">
-<title>میثم مردانی | صدای ریشه‌ها</title>
+<meta name="theme-color" content="#111b1b">
+<meta name="description" content="میثم مردانی؛ موسیقی، هنر و هویت فرهنگی لَک.">
+<title>میثم مردانی | روایت صدا</title>
 
 <style>
 :root{
-  --bg:#101e20;
-  --panel:#192c2c;
-  --panel2:#213938;
-  --cream:#eee5d3;
-  --gold:#c6a36b;
-  --copper:#a9684e;
-  --sage:#78948a;
-  --muted:#a9b4a9;
-  --line:rgba(238,229,211,.13);
+  --ink:#111b1b;
+  --deep:#172725;
+  --green:#29423b;
+  --sage:#82988a;
+  --paper:#eee5d3;
+  --muted:#aaa99c;
+  --copper:#b67555;
+  --gold:#c7a875;
+  --line:rgba(238,229,211,.17);
 }
-
 *{box-sizing:border-box}
-html{scroll-behavior:smooth}
+html{scroll-behavior:smooth;scroll-padding-top:90px}
 body{
-  margin:0;
-  background:var(--bg);
-  color:var(--cream);
-  font-family:Tahoma,"Segoe UI",sans-serif;
-  line-height:1.9;
+  margin:0;background:var(--ink);color:var(--paper);
+  font-family:Tahoma,"Segoe UI",sans-serif;line-height:1.9;
 }
 a{color:inherit;text-decoration:none}
 button{font:inherit}
-.container{width:min(1160px,91%);margin:auto}
+.container{width:min(1200px,91%);margin:auto}
+::selection{background:var(--gold);color:var(--ink)}
 
 /* Navigation */
 header{
-  position:sticky;
-  top:0;
-  z-index:50;
-  background:rgba(16,30,32,.91);
+  position:fixed;top:0;left:0;right:0;z-index:50;
+  background:rgba(17,27,27,.82);
   backdrop-filter:blur(18px);
   border-bottom:1px solid var(--line);
 }
 .nav{
-  min-height:78px;
-  display:flex;
-  align-items:center;
-  justify-content:space-between;
-  gap:20px;
+  min-height:78px;display:flex;align-items:center;
+  justify-content:space-between;gap:20px;
 }
-.logo{
-  display:flex;
-  align-items:center;
-  gap:13px;
+.brand{display:flex;align-items:center;gap:12px}
+.brand-icon{
+  width:42px;height:42px;border:1px solid var(--gold);
+  display:grid;place-items:center;color:var(--gold);
+  transform:rotate(45deg);font-size:21px;
 }
-.logo-symbol{
-  width:43px;
-  height:43px;
-  border:1px solid var(--gold);
-  display:grid;
-  place-items:center;
-  color:var(--gold);
-  font-size:24px;
-  transform:rotate(45deg);
+.brand-icon span{transform:rotate(-45deg)}
+.brand-text strong{display:block;font-size:16px}
+.brand-text small{
+  display:block;color:var(--gold);font-size:9px;
+  letter-spacing:3px;direction:ltr;text-align:right;
 }
-.logo-symbol span{transform:rotate(-45deg)}
-.logo-name strong{display:block;font-size:16px}
-.logo-name small{
-  display:block;
-  color:var(--gold);
-  font-size:9px;
-  letter-spacing:3px;
-  direction:ltr;
-  text-align:right;
-}
-.nav-links{
-  display:flex;
-  align-items:center;
-  gap:28px;
-  font-size:13px;
-  color:var(--muted);
-}
+.nav-links{display:flex;gap:27px;color:#c1c2b6;font-size:12px}
+.nav-links a{transition:.2s}
 .nav-links a:hover{color:var(--gold)}
-.nav-cta{
-  border:1px solid var(--gold);
-  padding:8px 17px;
-  color:var(--gold);
-  font-size:12px;
+.nav-action{
+  border:1px solid var(--gold);color:var(--gold);
+  padding:8px 17px;font-size:11px;
+}
+.menu-button{
+  display:none;background:none;border:1px solid var(--line);
+  color:var(--paper);padding:6px 11px;cursor:pointer;
 }
 
 /* Hero */
 .hero{
-  min-height:690px;
-  position:relative;
-  display:flex;
-  align-items:center;
-  overflow:hidden;
+  min-height:820px;position:relative;overflow:hidden;
+  display:flex;align-items:center;
   background:
-    radial-gradient(ellipse at 75% 35%,rgba(120,148,138,.20),transparent 40%),
-    radial-gradient(ellipse at 10% 80%,rgba(169,104,78,.15),transparent 35%),
-    linear-gradient(130deg,#101e20,#192e2d);
+    radial-gradient(ellipse at 75% 42%,rgba(130,152,138,.2),transparent 40%),
+    radial-gradient(ellipse at 10% 85%,rgba(182,117,85,.13),transparent 35%),
+    linear-gradient(135deg,#111b1b,#1d302d);
 }
-.hero:before{
-  content:"";
-  position:absolute;
-  width:460px;
-  height:460px;
-  border:1px solid rgba(198,163,107,.2);
-  transform:rotate(45deg);
-  left:-220px;
-  top:90px;
+.hero-art{
+  position:absolute;left:-80px;top:100px;
+  width:min(48vw,570px);aspect-ratio:1;
+  opacity:.72;pointer-events:none;
 }
-.hero:after{
-  content:"";
-  position:absolute;
-  width:350px;
-  height:350px;
-  border:1px solid rgba(198,163,107,.16);
-  transform:rotate(45deg);
-  left:-165px;
-  top:145px;
+.hero-art svg{width:100%;height:100%}
+.hero-content{position:relative;z-index:2;padding:155px 0 90px;max-width:780px}
+.kicker{
+  display:flex;align-items:center;gap:13px;
+  color:var(--gold);font-size:11px;letter-spacing:3px;
 }
-.hero-content{
-  position:relative;
-  z-index:2;
-  max-width:790px;
-  padding:100px 0;
-}
-.eyebrow{
-  color:var(--gold);
-  font-size:12px;
-  letter-spacing:4px;
-  direction:ltr;
-  text-align:right;
-}
+.kicker:before{content:"";width:48px;height:1px;background:var(--gold)}
 .hero h1{
-  font-size:clamp(54px,10vw,110px);
-  line-height:1.35;
-  margin:18px 0 8px;
-  font-weight:900;
+  font-size:clamp(62px,11vw,132px);
+  line-height:1.25;margin:25px 0 0;font-weight:900;
+  letter-spacing:-4px;
 }
 .hero h1 span{color:var(--gold)}
-.hero-subtitle{
-  font-size:clamp(16px,2vw,21px);
-  color:#c8c9bc;
-  margin:12px 0;
+.hero-en{
+  direction:ltr;text-align:right;
+  font-size:clamp(15px,2vw,22px);
+  letter-spacing:8px;color:var(--sage);
+  margin-top:12px;
+}
+.hero-line{
+  width:90px;height:2px;background:var(--copper);
+  margin:35px 0 25px;
 }
 .hero-description{
-  color:var(--muted);
-  max-width:560px;
-  font-size:15px;
-  margin:24px 0 34px;
+  color:#c2c2b6;max-width:560px;
+  font-size:15px;line-height:2.5;
 }
-.hero-actions{
-  display:flex;
-  flex-wrap:wrap;
-  gap:13px;
-}
+.hero-buttons{display:flex;gap:12px;flex-wrap:wrap;margin-top:30px}
 .btn{
-  display:inline-flex;
-  align-items:center;
-  justify-content:center;
-  gap:9px;
-  padding:12px 24px;
-  transition:.25s;
-  font-size:13px;
+  display:inline-flex;align-items:center;justify-content:center;
+  padding:12px 24px;font-size:12px;transition:.25s;
 }
-.btn-primary{
-  background:var(--gold);
-  color:#172320;
-  font-weight:bold;
+.btn-gold{background:var(--gold);color:var(--ink);font-weight:bold}
+.btn-gold:hover{background:var(--paper);transform:translateY(-3px)}
+.btn-line{border:1px solid var(--line);color:var(--paper)}
+.btn-line:hover{border-color:var(--gold);color:var(--gold)}
+.hero-foot{
+  margin-top:75px;color:var(--muted);font-size:10px;
+  display:flex;align-items:center;gap:15px;
 }
-.btn-primary:hover{background:var(--cream);transform:translateY(-3px)}
-.btn-outline{
-  border:1px solid rgba(238,229,211,.35);
-  color:var(--cream);
-}
-.btn-outline:hover{border-color:var(--gold);color:var(--gold)}
-.hero-index{
-  margin-top:75px;
-  display:flex;
-  align-items:center;
-  gap:15px;
-  color:var(--muted);
-  font-size:11px;
-}
-.hero-index:before{
-  content:"";
-  width:60px;
-  height:1px;
-  background:var(--gold);
-}
+.hero-foot:before{content:"";width:50px;height:1px;background:var(--gold)}
 
-/* Pattern */
-.pattern-strip{
-  height:9px;
+/* Decorative band */
+.ornament-band{
+  height:13px;
   background:
-    repeating-linear-gradient(45deg,
-    var(--gold) 0 2px,transparent 2px 12px),
-    repeating-linear-gradient(-45deg,
-    var(--copper) 0 1px,transparent 1px 12px);
-  opacity:.65;
+  repeating-linear-gradient(45deg,transparent 0 9px,rgba(199,168,117,.75) 9px 10px),
+  repeating-linear-gradient(-45deg,transparent 0 9px,rgba(182,117,85,.5) 9px 10px);
+  border-top:1px solid rgba(199,168,117,.3);
+  border-bottom:1px solid rgba(199,168,117,.3);
 }
 
-/* Common sections */
-section{padding:105px 0}
-.section-head{
-  margin-bottom:45px;
+/* Sections */
+section{padding:110px 0}
+.section-top{
+  display:flex;justify-content:space-between;align-items:end;
+  gap:20px;margin-bottom:45px;
 }
-.section-head small{
-  color:var(--gold);
-  letter-spacing:3px;
-  font-size:11px;
-}
-.section-head h2{
-  font-size:clamp(29px,5vw,46px);
-  margin:8px 0;
-}
-.section-head p{
-  color:var(--muted);
-  font-size:14px;
-}
-.section-number{
-  color:rgba(198,163,107,.3);
-  font-size:14px;
-  letter-spacing:3px;
-}
+.section-label{color:var(--gold);font-size:10px;letter-spacing:3px}
+.section-title{font-size:clamp(30px,5vw,48px);margin:7px 0 0}
+.section-desc{color:var(--muted);font-size:13px;max-width:450px}
+.section-count{color:rgba(199,168,117,.4);font-size:13px;letter-spacing:3px}
 
-/* Intro */
-.intro-grid{
-  display:grid;
-  grid-template-columns:1.1fr .9fr;
-  gap:65px;
-  align-items:center;
+/* Manifesto */
+.manifesto{background:var(--paper);color:#24332d}
+.manifesto-grid{
+  display:grid;grid-template-columns:1fr .8fr;gap:70px;align-items:center;
 }
-.intro-copy p{
-  color:#bdc4b8;
-  font-size:16px;
-  line-height:2.5;
+.manifesto .section-label{color:#946747}
+.manifesto .section-desc{color:#68756b}
+.manifesto-text{
+  font-size:16px;line-height:2.7;color:#425148;
 }
-.intro-visual{
-  min-height:340px;
-  background:
-    linear-gradient(145deg,rgba(120,148,138,.3),rgba(16,30,32,.4)),
-    repeating-linear-gradient(45deg,transparent 0 24px,rgba(198,163,107,.1) 24px 25px),
-    var(--panel);
-  border:1px solid var(--line);
-  display:grid;
-  place-items:center;
-  position:relative;
-  overflow:hidden;
+.manifesto-quote{
+  font-size:clamp(26px,4vw,43px);
+  line-height:2;color:#263a32;font-weight:bold;
 }
-.intro-visual:before,.intro-visual:after{
-  content:"";
-  position:absolute;
-  width:190px;height:190px;
-  border:1px solid var(--gold);
-  transform:rotate(45deg);
+.manifesto-quote span{color:#a76c4c}
+.manifesto-mark{
+  min-height:300px;display:grid;place-items:center;
+  position:relative;background:#d9d0bb;overflow:hidden;
 }
-.intro-visual:after{width:140px;height:140px}
-.intro-emblem{
-  position:relative;
-  z-index:1;
-  color:var(--gold);
-  font-size:66px;
+.manifesto-mark:before,.manifesto-mark:after{
+  content:"";position:absolute;width:190px;height:190px;
+  border:1px solid #a4774d;transform:rotate(45deg);
 }
+.manifesto-mark:after{width:135px;height:135px}
+.manifesto-mark b{position:relative;z-index:1;font-size:65px;color:#8b674b}
 
 /* Music */
-.music-section{
-  background:#172a2a;
-  border-top:1px solid var(--line);
-  border-bottom:1px solid var(--line);
+.music{background:var(--deep)}
+.music .section-desc{color:#aeb8ac}
+.music-feature{
+  display:grid;grid-template-columns:1.1fr .9fr;
+  gap:28px;margin-bottom:35px;
 }
-.music-header{
-  display:flex;
-  justify-content:space-between;
-  align-items:end;
-  gap:20px;
-  margin-bottom:40px;
-}
-.music-header p{color:var(--muted);font-size:13px}
-.music-grid{
-  display:grid;
-  grid-template-columns:repeat(3,1fr);
-  gap:23px;
-}
-.song-card{
-  background:var(--panel);
-  border:1px solid var(--line);
-  padding:12px;
-  transition:.3s;
-}
-.song-card:hover{
-  transform:translateY(-7px);
-  border-color:var(--gold);
-}
-.cover{
-  position:relative;
-  aspect-ratio:1/1;
-  overflow:hidden;
+.feature-card{
+  min-height:300px;position:relative;overflow:hidden;
   background:
-    radial-gradient(circle at 50% 40%,#78948a,#28413c 55%,#101e20);
-  display:grid;
-  place-items:center;
+    radial-gradient(circle at 75% 30%,rgba(199,168,117,.25),transparent 35%),
+    linear-gradient(135deg,#314a40,#182925);
+  border:1px solid var(--line);
+  padding:35px;display:flex;flex-direction:column;justify-content:end;
 }
-.cover:before{
-  content:"";
-  position:absolute;
-  inset:18px;
-  border:1px solid rgba(198,163,107,.6);
-  transform:rotate(45deg) scale(.7);
+.feature-card:before{
+  content:"✳";position:absolute;left:35px;top:20px;
+  font-size:145px;color:rgba(199,168,117,.16);
 }
-.cover img{
-  position:absolute;
-  inset:0;
-  width:100%;
-  height:100%;
-  object-fit:cover;
-  z-index:2;
+.feature-card small{color:var(--gold);letter-spacing:2px}
+.feature-card h3{font-size:30px;margin:7px 0}
+.feature-card p{color:#c2c7b9;font-size:13px}
+.feature-side{
+  border:1px solid var(--line);padding:30px;
+  display:flex;flex-direction:column;justify-content:center;
 }
-.cover-fallback{
-  position:relative;
-  z-index:1;
-  text-align:center;
-  color:var(--gold);
+.feature-side strong{font-size:21px;color:var(--gold)}
+.feature-side p{color:var(--muted);font-size:13px;line-height:2.5}
+.track-list{display:grid;gap:10px}
+.track{
+  display:grid;grid-template-columns:45px 1fr auto;
+  align-items:center;gap:16px;
+  padding:15px 18px;background:rgba(255,255,255,.035);
+  border:1px solid transparent;transition:.2s;
 }
-.cover-fallback .star{font-size:45px}
-.cover-fallback strong{display:block;font-size:20px}
-.cover-fallback small{color:var(--cream);font-size:10px}
-.song-details{
-  padding:17px 5px 5px;
-  display:flex;
-  justify-content:space-between;
-  align-items:center;
-  gap:10px;
-}
-.song-details h3{margin:0;font-size:16px}
-.song-details p{margin:4px 0 0;color:var(--muted);font-size:11px}
-.song-play{
-  width:42px;height:42px;
-  border-radius:50%;
-  border:1px solid var(--gold);
-  background:transparent;
-  color:var(--gold);
+.track:hover,.track.active{border-color:var(--gold);background:rgba(199,168,117,.07)}
+.track-number{color:var(--gold);font-size:12px;direction:ltr}
+.track-name{font-size:14px;font-weight:bold}
+.track-artist{font-size:10px;color:var(--muted)}
+.track-button{
+  width:38px;height:38px;border:1px solid var(--gold);
+  border-radius:50%;background:transparent;color:var(--gold);
   cursor:pointer;
-  flex-shrink:0;
 }
-.song-play:hover,.song-play.active{
-  background:var(--gold);
-  color:var(--bg);
+.track-button:hover,.track.active .track-button{
+  background:var(--gold);color:var(--ink);
 }
 
-/* Culture */
-.culture-grid{
-  display:grid;
-  grid-template-columns:repeat(3,1fr);
-  gap:18px;
+/* Identity */
+.identity-grid{
+  display:grid;grid-template-columns:repeat(3,1fr);gap:16px;
 }
-.culture-card{
-  padding:28px;
-  min-height:205px;
-  border:1px solid var(--line);
-  background:linear-gradient(145deg,#1d3532,#172725);
+.identity-card{
+  border:1px solid var(--line);padding:28px;
+  min-height:235px;position:relative;overflow:hidden;
+  background:linear-gradient(145deg,#1b302c,#142220);
 }
-.culture-card .icon{
-  color:var(--gold);
-  font-size:29px;
+.identity-card:after{
+  content:"";position:absolute;width:100px;height:100px;
+  border:1px solid rgba(199,168,117,.24);
+  transform:rotate(45deg);left:-45px;bottom:-45px;
 }
-.culture-card h3{font-size:17px}
-.culture-card p{
-  color:var(--muted);
-  font-size:13px;
-}
+.identity-icon{font-size:32px;color:var(--gold)}
+.identity-card h3{font-size:17px}
+.identity-card p{font-size:12px;color:var(--muted);line-height:2.4}
 
 /* Artist */
-.artist-section{
+.artist{
   background:
-    radial-gradient(ellipse at 90% 50%,rgba(169,104,78,.12),transparent 45%),
-    #142524;
+    radial-gradient(ellipse at 15% 50%,rgba(182,117,85,.15),transparent 40%),
+    #182725;
 }
-.artist-box{
-  max-width:820px;
-  margin:auto;
-  text-align:center;
+.artist-inner{max-width:850px;margin:auto;text-align:center}
+.artist-inner .big-quote{
+  font-size:clamp(25px,4vw,42px);
+  color:var(--gold);line-height:2.1;margin:25px 0;
 }
-.artist-box .quote{
-  color:var(--gold);
-  font-size:clamp(22px,4vw,36px);
-  line-height:2;
-  margin:20px 0 30px;
-}
-.artist-box p{
-  color:#bdc4b8;
-  line-height:2.5;
-  font-size:15px;
-}
+.artist-inner p{color:#bdc4b8;font-size:14px;line-height:2.7}
 
 /* Footer */
-footer{
-  padding:60px 0 130px;
-  text-align:center;
-  border-top:1px solid var(--line);
-}
-.footer-brand{
-  color:var(--gold);
-  font-size:27px;
-  font-weight:bold;
-}
-.footer-en{
-  color:var(--muted);
-  font-size:10px;
-  letter-spacing:5px;
-  direction:ltr;
-}
-footer p{color:var(--muted);font-size:12px}
+footer{padding:65px 0 135px;text-align:center}
+.footer-name{font-size:32px;font-weight:bold;color:var(--gold)}
+.footer-english{direction:ltr;letter-spacing:6px;font-size:10px;color:var(--muted)}
+.footer-rule{width:70px;height:1px;background:var(--copper);margin:25px auto}
+footer p{font-size:11px;color:var(--muted)}
 
 /* Player */
 .player{
-  position:fixed;
-  bottom:0;left:0;right:0;
-  z-index:100;
-  background:rgba(12,24,25,.96);
+  position:fixed;bottom:0;left:0;right:0;z-index:80;
+  background:rgba(12,21,21,.97);
   border-top:1px solid var(--gold);
   backdrop-filter:blur(20px);
 }
 .player-inner{
-  width:min(1160px,91%);
-  margin:auto;
-  min-height:85px;
-  display:grid;
-  grid-template-columns:1fr auto 1fr;
-  align-items:center;
-  gap:20px;
+  width:min(1200px,91%);margin:auto;min-height:82px;
+  display:grid;grid-template-columns:1fr auto 1fr;
+  align-items:center;gap:20px;
 }
-.now-title{font-size:13px;font-weight:bold}
-.now-subtitle{font-size:10px;color:var(--muted)}
-.player-controls{
-  display:flex;align-items:center;gap:15px;
-}
+.player-title{font-size:12px;font-weight:bold}
+.player-sub{font-size:10px;color:var(--muted)}
+.player-controls{display:flex;align-items:center;gap:15px}
 .player-controls button{
-  border:0;background:transparent;
-  color:var(--cream);cursor:pointer;font-size:19px;
+  border:0;background:none;color:var(--paper);
+  font-size:19px;cursor:pointer;
 }
-.player-controls .main-play{
-  width:42px;height:42px;
-  border-radius:50%;
-  background:var(--gold);
-  color:var(--bg);
+.player-controls .play-main{
+  width:42px;height:42px;border-radius:50%;
+  background:var(--gold);color:var(--ink);
 }
-.progress-box{
-  display:flex;align-items:center;gap:9px;
-  color:var(--muted);font-size:10px;
-}
-input[type=range]{
-  width:100%;
-  accent-color:var(--gold);
-  cursor:pointer;
-}
+.timeline{display:flex;align-items:center;gap:9px;color:var(--muted);font-size:10px}
+input[type=range]{width:100%;accent-color:var(--gold);cursor:pointer}
 audio{display:none}
 
+/* Responsive */
 @media(max-width:800px){
   .nav{flex-wrap:wrap;padding:12px 0}
   .nav-links{gap:15px;font-size:11px}
-  .nav-cta{display:none}
-  .hero{min-height:590px}
-  .intro-grid{grid-template-columns:1fr;gap:30px}
-  .intro-visual{min-height:240px}
-  .music-grid{grid-template-columns:repeat(2,1fr)}
-  .culture-grid{grid-template-columns:1fr 1fr}
-  .player-inner{grid-template-columns:1fr auto;gap:5px;padding:10px 0}
-  .progress-box{grid-column:1/-1}
+  .nav-action{display:none}
+  .hero{min-height:740px}
+  .hero-art{width:75vw;left:-140px;top:180px}
+  .manifesto-grid,.music-feature{grid-template-columns:1fr;gap:25px}
+  .manifesto-mark{min-height:230px}
+  .identity-grid{grid-template-columns:1fr 1fr}
+  .player-inner{grid-template-columns:1fr auto;padding:10px 0;gap:7px}
+  .timeline{grid-column:1/-1}
 }
-@media(max-width:480px){
+@media(max-width:500px){
   .nav-links{width:100%;justify-content:space-between}
-  .hero h1{font-size:58px}
+  .hero h1{font-size:60px;letter-spacing:-2px}
+  .hero-en{letter-spacing:4px}
   section{padding:75px 0}
-  .music-grid,.culture-grid{grid-template-columns:1fr}
-  .music-header{display:block}
-  .song-card{max-width:380px;width:100%;margin:auto}
+  .section-top{display:block}
+  .section-count{display:none}
+  .identity-grid{grid-template-columns:1fr}
+  .feature-card{min-height:240px;padding:24px}
+  .feature-side{padding:22px}
+  .track{padding:12px;gap:10px}
 }
 </style>
 </head>
@@ -487,137 +314,174 @@ audio{display:none}
 
 <header>
   <div class="container nav">
-    <a class="logo" href="#home">
-      <span class="logo-symbol"><span>م</span></span>
-      <span class="logo-name">
+    <a class="brand" href="#home">
+      <span class="brand-icon"><span>م</span></span>
+      <span class="brand-text">
         <strong>میثم مردانی</strong>
         <small>MEYSAM MARDANI</small>
       </span>
     </a>
     <nav class="nav-links">
       <a href="#home">خانه</a>
-      <a href="#about">هنرمند</a>
+      <a href="#about">نگاه هنری</a>
       <a href="#music">موسیقی</a>
-      <a href="#culture">هویت</a>
+      <a href="#identity">هویت</a>
     </nav>
-    <a href="#music" class="nav-cta">شنیدن آثار ↙</a>
+    <a class="nav-action" href="#music">ورود به مجموعه آثار ↙</a>
   </div>
 </header>
 
 <main>
 
 <section class="hero" id="home">
+  <div class="hero-art" aria-hidden="true">
+    <svg viewBox="0 0 500 500" fill="none">
+      <g stroke="#c7a875" stroke-width="1">
+        <rect x="95" y="95" width="310" height="310" transform="rotate(45 250 250)"/>
+        <rect x="135" y="135" width="230" height="230" transform="rotate(45 250 250)"/>
+        <rect x="175" y="175" width="150" height="150" transform="rotate(45 250 250)"/>
+        <circle cx="250" cy="250" r="95"/>
+        <circle cx="250" cy="250" r="65"/>
+        <path d="M250 45V455M45 250H455M105 105L395 395M395 105L105 395"/>
+        <path d="M250 145L355 250L250 355L145 250Z"/>
+        <path d="M250 185L315 250L250 315L185 250Z"/>
+      </g>
+      <g fill="#b67555">
+        <circle cx="250" cy="45" r="4"/>
+        <circle cx="250" cy="455" r="4"/>
+        <circle cx="45" cy="250" r="4"/>
+        <circle cx="455" cy="250" r="4"/>
+      </g>
+    </svg>
+  </div>
   <div class="container">
     <div class="hero-content">
-      <div class="eyebrow">ART · MUSIC · HERITAGE</div>
+      <div class="kicker">AN ARTISTIC IDENTITY</div>
       <h1>میثم <span>مردانی</span></h1>
-      <div class="hero-subtitle">صدایی از ریشه‌ها، نگاهی به آینده</div>
+      <div class="hero-en">MEYSAM MARDANI</div>
+      <div class="hero-line"></div>
       <p class="hero-description">
-        جایی که موسیقی با هویت پیوند می‌خورد؛
-        روایتی هنری با الهام از فرهنگ لَک،
-        زیبایی طبیعت زاگرس و زبان احساس.
+        موسیقی، هنر و روایت هویت؛
+        پیوندی میان ریشه‌های فرهنگی لَک و نگاه خلاقانه امروز.
+        اینجا خانه آثار و جهان هنری میثم مردانی است.
       </p>
-      <div class="hero-actions">
-        <a class="btn btn-primary" href="#music">♪ کشف آثار موسیقی</a>
-        <a class="btn btn-outline" href="#about">درباره هنرمند</a>
+      <div class="hero-buttons">
+        <a class="btn btn-gold" href="#music">♫ شنیدن آثار</a>
+        <a class="btn btn-line" href="#about">کشف جهان هنری</a>
       </div>
-      <div class="hero-index">OFFICIAL ARTIST WEBSITE · 01 / 04</div>
+      <div class="hero-foot">OFFICIAL ARTIST SPACE · MM</div>
     </div>
   </div>
 </section>
 
-<div class="pattern-strip"></div>
+<div class="ornament-band"></div>
 
-<section id="about">
-  <div class="container intro-grid">
-    <div class="intro-copy">
-      <div class="section-head">
-        <small>THE ARTIST · 01</small>
-        <h2>هنر، فراتر از صدا</h2>
+<section class="manifesto" id="about">
+  <div class="container manifesto-grid">
+    <div>
+      <div class="section-label">THE ARTIST'S WORLD · 01</div>
+      <div class="manifesto-quote">
+        هنر از ریشه آغاز می‌شود؛
+        <span>و با نگاه تازه ادامه پیدا می‌کند.</span>
       </div>
-      <p>
-        میثم مردانی؛ نامی در مسیر موسیقی و بیان هنری.
-        این فضا برای معرفی آثار، روایت احساس و بازتاب
-        پیوند هنر امروز با ریشه‌های فرهنگی لَک ساخته شده است.
-      </p>
-      <p>
-        هویت فرهنگی، الهام هنری و موسیقی در کنار هم
-        دنیایی مستقل و معاصر می‌سازند.
+      <p class="manifesto-text">
+        این صفحه برای معرفی آثار موسیقی و بازتاب جهان هنری
+        میثم مردانی ساخته شده است؛ فضایی که در آن هویت،
+        موسیقی و زیبایی‌شناسی معاصر در کنار یکدیگر قرار می‌گیرند.
       </p>
     </div>
-    <div class="intro-visual">
-      <div class="intro-emblem">✳</div>
+    <div class="manifesto-mark">
+      <b>✳</b>
     </div>
   </div>
 </section>
 
-<section class="music-section" id="music">
+<section class="music" id="music">
   <div class="container">
-    <div class="music-header">
-      <div class="section-head">
-        <small>THE SOUND COLLECTION · 02</small>
-        <h2>مجموعه آثار</h2>
-        <p>پنج روایت موسیقایی از میثم مردانی</p>
+    <div class="section-top">
+      <div>
+        <div class="section-label">MUSIC ARCHIVE · 02</div>
+        <h2 class="section-title">آرشیو موسیقی</h2>
+        <p class="section-desc">آثار میثم مردانی؛ برای شنیدن، کشف‌کردن و به‌خاطر سپردن.</p>
       </div>
-      <span class="section-number">MM / MUSIC</span>
+      <div class="section-count">MM / 005 TRACKS</div>
     </div>
-    <div class="music-grid" id="musicGrid"></div>
+
+    <div class="music-feature">
+      <div class="feature-card">
+        <small>THE SOUND COLLECTION</small>
+        <h3>روایت صدا</h3>
+        <p>مجموعه‌ای از آثار موسیقی میثم مردانی</p>
+      </div>
+      <div class="feature-side">
+        <strong>به موسیقی گوش بسپار</strong>
+        <p>
+          از فهرست آثار، آهنگ مورد علاقه‌ات را انتخاب کن.
+          پخش‌کننده پایین صفحه همراه تو خواهد بود.
+        </p>
+        <a class="btn btn-line" href="#trackList">مشاهده فهرست آهنگ‌ها ↓</a>
+      </div>
+    </div>
+
+    <div class="track-list" id="trackList"></div>
   </div>
 </section>
 
-<section id="culture">
+<section id="identity">
   <div class="container">
-    <div class="section-head">
-      <small>CULTURE & IDENTITY · 03</small>
-      <h2>ریشه‌ها، الهام، هویت</h2>
-      <p>سه نگاه به جهان هنری این مجموعه</p>
+    <div class="section-top">
+      <div>
+        <div class="section-label">ROOTS & INSPIRATION · 03</div>
+        <h2 class="section-title">ریشه‌های یک نگاه</h2>
+        <p class="section-desc">سه وجه از جهان بصری و هنری این وب‌سایت.</p>
+      </div>
+      <div class="section-count">CULTURE / ART / SOUND</div>
     </div>
 
-    <div class="culture-grid">
-      <article class="culture-card">
-        <div class="icon">◇</div>
-        <h3>هویت لَک</h3>
-        <p>الهام از ریشه‌های فرهنگی، روایت‌ها و میراث هنری لَک.</p>
+    <div class="identity-grid">
+      <article class="identity-card">
+        <div class="identity-icon">◇</div>
+        <h3>فرهنگ لَک</h3>
+        <p>توجه به هویت فرهنگی، روایت‌ها و میراث هنری لَک؛ با احترام به اصالت آن.</p>
       </article>
-      <article class="culture-card">
-        <div class="icon">✳</div>
-        <h3>هنر و نقش</h3>
-        <p>بازآفرینی هندسه و زیبایی نقش‌های بومی در زبان طراحی امروز.</p>
+      <article class="identity-card">
+        <div class="identity-icon">✳</div>
+        <h3>نقش و هندسه</h3>
+        <p>الهام از هندسه، تکرار و ساختار نقش‌های بومی در یک زبان بصری معاصر.</p>
       </article>
-      <article class="culture-card">
-        <div class="icon">♫</div>
+      <article class="identity-card">
+        <div class="identity-icon">♫</div>
         <h3>موسیقی و احساس</h3>
-        <p>موسیقی به‌عنوان راهی برای روایت، ارتباط و بیان هنری.</p>
+        <p>موسیقی به‌عنوان راهی برای بیان احساس، ساختن خاطره و ارتباط با مخاطب.</p>
       </article>
     </div>
   </div>
 </section>
 
-<section class="artist-section">
-  <div class="container artist-box">
-    <div class="section-head">
-      <small>ARTIST STATEMENT · 04</small>
-      <h2>روایت یک هویت</h2>
-    </div>
-    <div class="quote">
-      «ریشه‌ها، آغاز یک روایت‌اند؛
-      هنر، ادامه آن.»
+<section class="artist">
+  <div class="container artist-inner">
+    <div class="section-label">ARTIST STATEMENT · 04</div>
+    <div class="big-quote">
+      «ریشه‌ها هویت می‌سازند؛
+      هنر به آن صدا می‌بخشد.»
     </div>
     <p>
-      این وب‌سایت خانه‌ای برای آثار و دنیای هنری میثم مردانی است؛
-      فضایی که در آن اصالت فرهنگی با نگاه معاصر همراه می‌شود.
+      میثم مردانی؛ در این وب‌سایت، موسیقی و نگاه هنری
+      در کنار الهام از فرهنگ لَک قرار گرفته‌اند.
+      این صفحه فضایی برای معرفی آثار و شکل‌گیری یک هویت هنری مستقل است.
     </p>
   </div>
 </section>
 
 </main>
 
-<div class="pattern-strip"></div>
+<div class="ornament-band"></div>
 
 <footer>
   <div class="container">
-    <div class="footer-brand">میثم مردانی</div>
-    <div class="footer-en">MEYSAM MARDANI</div>
+    <div class="footer-name">میثم مردانی</div>
+    <div class="footer-english">MEYSAM MARDANI</div>
+    <div class="footer-rule"></div>
     <p>موسیقی · هنر · هویت فرهنگی لَک</p>
     <p>© تمامی حقوق این وب‌سایت محفوظ است.</p>
   </div>
@@ -626,15 +490,15 @@ audio{display:none}
 <div class="player">
   <div class="player-inner">
     <div>
-      <div class="now-title" id="currentTitle">یک آهنگ انتخاب کن</div>
-      <div class="now-subtitle">MEYSAM MARDANI</div>
+      <div class="player-title" id="currentTitle">یک آهنگ انتخاب کن</div>
+      <div class="player-sub">MEYSAM MARDANI</div>
     </div>
     <div class="player-controls">
       <button id="prevBtn" aria-label="آهنگ قبلی">⏮</button>
-      <button class="main-play" id="playBtn" aria-label="پخش">▶</button>
+      <button class="play-main" id="playBtn" aria-label="پخش">▶</button>
       <button id="nextBtn" aria-label="آهنگ بعدی">⏭</button>
     </div>
-    <div class="progress-box">
+    <div class="timeline">
       <span id="currentTime">0:00</span>
       <input id="progress" type="range" min="0" max="100" value="0">
       <span id="duration">0:00</span>
@@ -646,127 +510,119 @@ audio{display:none}
 
 <script>
 const songs=[
-  {title:"بانو",file:"song1.mp3",cover:"cover1.jpg"},
-  {title:"حاکم کوت",file:"song2.mp3",cover:"cover2.jpg"},
-  {title:"نازک نارنجی",file:"song3.mp3",cover:"cover3.jpg"},
-  {title:"آهنگ قاضی",file:"song4.mp3",cover:"cover4.jpg"},
-  {title:"کاچاق چی",file:"song5.mp3",cover:"cover5.jpg"}
+  {title:"بانو",file:"song1.mp3"},
+  {title:"حاکم کوت",file:"song2.mp3"},
+  {title:"نازک نارنجی",file:"song3.mp3"},
+  {title:"آهنگ قاضی",file:"song4.mp3"},
+  {title:"کاچاق چی",file:"song5.mp3"}
 ];
 
-const grid=document.getElementById("musicGrid");
+const list=document.getElementById("trackList");
 const audio=document.getElementById("audio");
 const playBtn=document.getElementById("playBtn");
+const title=document.getElementById("currentTitle");
 const progress=document.getElementById("progress");
-const currentTitle=document.getElementById("currentTitle");
-const currentTime=document.getElementById("currentTime");
+const time=document.getElementById("currentTime");
 const duration=document.getElementById("duration");
 
-let currentIndex=-1;
+let current=-1;
 
-function renderSongs(){
-  grid.innerHTML=songs.map((song,index)=>`
-    <article class="song-card">
-      <div class="cover">
-        <div class="cover-fallback">
-          <div class="star">✳</div>
-          <strong>${song.title}</strong>
-          <small>MEYSAM MARDANI</small>
-        </div>
-        <img src="${song.cover}" alt="جلد ${song.title}"
-          onerror="this.style.display='none'">
+function render(){
+  list.innerHTML=songs.map((song,i)=>`
+    <div class="track" data-track="${i}">
+      <div class="track-number">${String(i+1).padStart(2,"0")}</div>
+      <div>
+        <div class="track-name">${song.title}</div>
+        <div class="track-artist">میثم مردانی · MUSIC COLLECTION</div>
       </div>
-      <div class="song-details">
-        <div>
-          <h3>${song.title}</h3>
-          <p>اثر میثم مردانی</p>
-        </div>
-        <button class="song-play" data-index="${index}"
-          aria-label="پخش ${song.title}">▶</button>
-      </div>
-    </article>
+      <button class="track-button" data-play="${i}" aria-label="پخش ${song.title}">▶</button>
+    </div>
   `).join("");
 
-  document.querySelectorAll(".song-play").forEach(button=>{
+  list.querySelectorAll("[data-play]").forEach(button=>{
     button.addEventListener("click",()=>{
-      playSong(Number(button.dataset.index));
+      const i=Number(button.dataset.play);
+      if(i===current&&!audio.paused){
+        audio.pause();
+      }else{
+        playSong(i);
+      }
     });
   });
 }
 
-function updateButtons(){
+function update(){
   playBtn.textContent=audio.paused?"▶":"Ⅱ";
-  document.querySelectorAll(".song-play").forEach((button,index)=>{
-    const active=index===currentIndex&&!audio.paused;
-    button.textContent=active?"Ⅱ":"▶";
-    button.classList.toggle("active",active);
+  list.querySelectorAll(".track").forEach((row,i)=>{
+    const active=i===current;
+    row.classList.toggle("active",active);
+    row.querySelector("button").textContent=
+      active&&!audio.paused?"Ⅱ":"▶";
   });
 }
 
-function playSong(index){
-  if(index<0||index>=songs.length)return;
-  currentIndex=index;
-  audio.src=songs[index].file;
-  currentTitle.textContent=songs[index].title;
+function playSong(i){
+  if(i<0||i>=songs.length)return;
+  current=i;
+  audio.src=songs[i].file;
+  title.textContent=songs[i].title;
   progress.value=0;
+  time.textContent="0:00";
+  duration.textContent="0:00";
 
-  audio.play().then(updateButtons).catch(()=>{
-    updateButtons();
+  audio.play().then(update).catch(()=>{
+    update();
     alert("فایل آهنگ پیدا نشد. نام فایل و محل آپلود آن را بررسی کن.");
   });
-  updateButtons();
+  update();
 }
 
 playBtn.addEventListener("click",()=>{
-  if(currentIndex===-1){
+  if(current===-1){
     playSong(0);
   }else if(audio.paused){
-    audio.play().then(updateButtons).catch(updateButtons);
+    audio.play().then(update).catch(update);
   }else{
     audio.pause();
-    updateButtons();
+    update();
   }
 });
 
 document.getElementById("nextBtn").addEventListener("click",()=>{
-  playSong((currentIndex+1)%songs.length);
+  playSong((current+1)%songs.length);
 });
 
 document.getElementById("prevBtn").addEventListener("click",()=>{
-  playSong((currentIndex-1+songs.length)%songs.length);
+  playSong((current-1+songs.length)%songs.length);
 });
 
-function formatTime(seconds){
-  if(!Number.isFinite(seconds))return "0:00";
-  const minutes=Math.floor(seconds/60);
-  const remaining=Math.floor(seconds%60);
-  return minutes+":"+String(remaining).padStart(2,"0");
+function clock(s){
+  if(!Number.isFinite(s))return "0:00";
+  return Math.floor(s/60)+":"+String(Math.floor(s%60)).padStart(2,"0");
 }
 
 audio.addEventListener("timeupdate",()=>{
   if(!Number.isFinite(audio.duration)||audio.duration<=0)return;
   progress.value=audio.currentTime/audio.duration*100;
-  currentTime.textContent=formatTime(audio.currentTime);
-  duration.textContent=formatTime(audio.duration);
+  time.textContent=clock(audio.currentTime);
+  duration.textContent=clock(audio.duration);
 });
 
 progress.addEventListener("input",()=>{
   if(Number.isFinite(audio.duration)&&audio.duration>0){
-    audio.currentTime=Number(progress.value)/100*audio.duration;
+    audio.currentTime=progress.value/100*audio.duration;
   }
 });
 
 audio.addEventListener("ended",()=>{
-  if(currentIndex<songs.length-1){
-    playSong(currentIndex+1);
-  }else{
-    updateButtons();
-  }
+  if(current<songs.length-1)playSong(current+1);
+  else update();
 });
 
-audio.addEventListener("play",updateButtons);
-audio.addEventListener("pause",updateButtons);
+audio.addEventListener("play",update);
+audio.addEventListener("pause",update);
 
-renderSongs();
+render();
 </script>
 
 </body>
