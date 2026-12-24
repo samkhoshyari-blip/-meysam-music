@@ -2,423 +2,784 @@
 <!DOCTYPE html>
 <html lang="fa" dir="rtl">
 <head>
-
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>میثم مردانی | MAYSAM MARDANI</title>
-<meta name="description" content="وب‌سایت رسمی موسیقی میثم مردانی">
+<meta name="theme-color" content="#090909">
+<meta name="description" content="وب‌سایت رسمی میثم مردانی؛ آثار موسیقی و دنیای هنری او.">
+<title>MEYSAM MARDANI | Official Website</title>
+
 <style>
-@import url('https://fonts.googleapis.com/css2?family=Vazirmatn:wght@400;500;600;700;800;900&display=swap');
-
 :root {
-  --gold: #e7bd72;
-  --gold2: #a77a38;
-  --bg: #090a0d;
-  --panel: #15171c;
-  --muted: #a6a6aa;
-  --white: #fffaf0;
+  --black: #090909;
+  --panel: #151515;
+  --panel2: #1d1b18;
+  --gold: #d6b36a;
+  --gold-light: #f0d99c;
+  --white: #f6f2e9;
+  --muted: #99958b;
+  --border: rgba(214,179,106,.22);
 }
 
-* {
-  margin: 0;
-  padding: 0;
-  box-sizing: border-box;
-}
+* { box-sizing: border-box; }
 
 html { scroll-behavior: smooth; }
 
 body {
-  background: var(--bg);
+  margin: 0;
+  background: var(--black);
   color: var(--white);
-  font-family: 'Vazirmatn', Tahoma, sans-serif;
+  font-family: Tahoma, "Segoe UI", sans-serif;
   line-height: 1.9;
 }
 
-a { color: inherit; text-decoration: none; }
-
-header {
-  background:
-    radial-gradient(ellipse at 15% 20%, #55401f66, transparent 40%),
-    radial-gradient(ellipse at 85% 90%, #46321d55, transparent 40%),
-    linear-gradient(135deg,#17191e,#08090c);
-  border-bottom: 1px solid #6f542d;
+a {
+  text-decoration: none;
+  color: inherit;
 }
 
-.topbar {
-  max-width: 1150px;
+button { font: inherit; }
+
+.container {
+  width: min(1160px, 91%);
   margin: auto;
-  padding: 22px;
+}
+
+.gold-line {
+  height: 3px;
+  background: linear-gradient(90deg, transparent, var(--gold), transparent);
+}
+
+header {
+  position: sticky;
+  top: 0;
+  z-index: 20;
+  background: rgba(9,9,9,.93);
+  backdrop-filter: blur(16px);
+  border-bottom: 1px solid var(--border);
+}
+
+.nav {
+  min-height: 78px;
   display: flex;
-  align-items: center;
   justify-content: space-between;
+  align-items: center;
   gap: 20px;
 }
 
 .logo {
-  font-size: 21px;
-  font-weight: 900;
   color: var(--gold);
+  font-size: 19px;
+  font-weight: bold;
+  letter-spacing: 1px;
 }
 
 .logo small {
   display: block;
-  font-size: 10px;
-  letter-spacing: 3px;
-  color: #b7a17c;
+  font-size: 9px;
+  color: var(--muted);
+  letter-spacing: 4px;
   direction: ltr;
+  text-align: right;
 }
 
-nav {
+.nav-links {
   display: flex;
-  gap: 25px;
-  color: #ded7c9;
-  font-size: 14px;
+  gap: 30px;
+  font-size: 13px;
+  color: #bdb8ae;
 }
 
-nav a:hover { color: var(--gold); }
+.nav-links a {
+  transition: .25s;
+}
+
+.nav-links a:hover { color: var(--gold); }
 
 .hero {
-  max-width: 1150px;
-  margin: auto;
-  min-height: 390px;
-  padding: 80px 25px;
+  min-height: 690px;
   display: flex;
-  flex-direction: column;
-  justify-content: center;
-  align-items: flex-start;
+  align-items: center;
+  position: relative;
+  overflow: hidden;
+  background:
+    radial-gradient(ellipse at 70% 40%, rgba(214,179,106,.12), transparent 38%),
+    radial-gradient(ellipse at 10% 80%, rgba(214,179,106,.06), transparent 35%),
+    linear-gradient(135deg, #090909, #14120e 55%, #090909);
 }
 
-.eyebrow {
+.hero::before {
+  content: "";
+  position: absolute;
+  width: 430px;
+  height: 430px;
+  border: 1px solid rgba(214,179,106,.16);
+  border-radius: 50%;
+  left: -180px;
+  top: 80px;
+  box-shadow:
+    0 0 0 35px rgba(214,179,106,.025),
+    0 0 0 70px rgba(214,179,106,.018);
+}
+
+.hero::after {
+  content: "M";
+  position: absolute;
+  left: 8%;
+  top: 50%;
+  transform: translateY(-50%);
+  font-family: Georgia, serif;
+  font-size: clamp(240px, 35vw, 460px);
+  font-weight: bold;
+  color: rgba(214,179,106,.035);
+  pointer-events: none;
+}
+
+.hero-content {
+  position: relative;
+  z-index: 2;
+  padding: 100px 0;
+}
+
+.hero-kicker {
   color: var(--gold);
-  border: 1px solid #8e6d3b;
-  padding: 5px 15px;
-  border-radius: 30px;
   font-size: 12px;
-  margin-bottom: 20px;
+  letter-spacing: 5px;
+  direction: ltr;
+  text-align: right;
 }
 
 .hero h1 {
-  font-size: clamp(38px, 7vw, 72px);
+  font-size: clamp(50px, 9vw, 105px);
+  line-height: 1.25;
+  margin: 15px 0 0;
   font-weight: 900;
-  line-height: 1.4;
 }
 
 .hero h1 span { color: var(--gold); }
 
-.hero p {
-  color: #bdb8ae;
-  margin-top: 15px;
+.english-name {
+  direction: ltr;
+  text-align: right;
+  font-family: Georgia, serif;
+  letter-spacing: 7px;
+  color: #c9c1b2;
+  font-size: clamp(16px, 2.5vw, 25px);
+  margin-top: 12px;
+}
+
+.hero-description {
   max-width: 550px;
+  color: #aaa59a;
+  font-size: 16px;
+  margin: 28px 0;
 }
 
-.hero-button {
-  margin-top: 28px;
-  display: inline-block;
-  background: linear-gradient(120deg,#f0d18d,#a77935);
-  color: #17110a;
-  font-weight: 800;
-  border-radius: 9px;
-  padding: 11px 26px;
-  transition: .25s;
-}
-
-.hero-button:hover {
-  transform: translateY(-3px);
-  box-shadow: 0 8px 25px #c69b4544;
-}
-
-.container {
-  width: min(1100px, 92%);
-  margin: auto;
-}
-
-.section {
-  padding: 65px 0;
-}
-
-.section-heading {
+.hero-actions {
   display: flex;
   align-items: center;
-  justify-content: space-between;
   gap: 15px;
-  margin-bottom: 28px;
+  flex-wrap: wrap;
+}
+
+.primary-button, .outline-button {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+  padding: 12px 27px;
+  transition: .25s;
+  font-size: 14px;
+}
+
+.primary-button {
+  background: var(--gold);
+  color: #111;
+  font-weight: bold;
+}
+
+.primary-button:hover {
+  background: var(--gold-light);
+  transform: translateY(-3px);
+}
+
+.outline-button {
+  border: 1px solid var(--border);
+  color: var(--gold);
+}
+
+.outline-button:hover {
+  border-color: var(--gold);
+  background: rgba(214,179,106,.07);
+}
+
+.hero-bottom {
+  margin-top: 75px;
+  display: flex;
+  align-items: center;
+  gap: 15px;
+  color: #77736a;
+  font-size: 11px;
+  letter-spacing: 3px;
+  direction: ltr;
+  justify-content: flex-start;
+}
+
+.hero-bottom::before {
+  content: "";
+  height: 1px;
+  width: 70px;
+  background: var(--gold);
+}
+
+section { padding: 100px 0; }
+
+.section-heading {
+  text-align: center;
+  margin-bottom: 48px;
+}
+
+.section-heading small {
+  color: var(--gold);
+  font-size: 11px;
+  letter-spacing: 4px;
+  direction: ltr;
+  display: block;
 }
 
 .section-heading h2 {
-  font-size: 25px;
-  font-weight: 800;
+  font-size: clamp(28px, 4vw, 43px);
+  margin: 7px 0;
 }
-
-.section-heading h2 span { color: var(--gold); }
 
 .section-heading p {
   color: var(--muted);
-  font-size: 12px;
+  font-size: 14px;
+  margin: 0;
+}
+
+.section-line {
+  width: 65px;
+  height: 2px;
+  background: var(--gold);
+  margin: 17px auto 0;
+}
+
+.music-section {
+  background:
+    radial-gradient(ellipse at 50% 0%, rgba(214,179,106,.07), transparent 50%),
+    #101010;
 }
 
 .music-grid {
   display: grid;
-  grid-template-columns: repeat(auto-fit,minmax(230px,1fr));
-  gap: 22px;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 24px;
 }
 
-.music-card {
-  background: linear-gradient(145deg,#1b1d22,#111216);
-  border: 1px solid #303036;
-  border-radius: 17px;
-  padding: 14px;
-  transition: .3s;
-  overflow: hidden;
+.song-card {
+  background: linear-gradient(145deg, #1d1b18, #111);
+  border: 1px solid rgba(214,179,106,.16);
+  padding: 13px;
+  transition: .35s;
 }
 
-.music-card:hover {
-  border-color: var(--gold2);
-  transform: translateY(-6px);
-  box-shadow: 0 15px 40px #0008;
-}
-
-.cover-box {
-  position: relative;
-  aspect-ratio: 1 / 1;
-  border-radius: 12px;
-  overflow: hidden;
-  background: linear-gradient(135deg,#46341f,#171719);
+.song-card:hover {
+  transform: translateY(-7px);
+  border-color: var(--gold);
+  box-shadow: 0 15px 45px rgba(0,0,0,.35);
 }
 
 .cover {
+  aspect-ratio: 1 / 1;
+  position: relative;
+  overflow: hidden;
+  background:
+    radial-gradient(circle at center, #51412b, #1b1812 55%, #0c0c0c);
+  display: grid;
+  place-items: center;
+}
+
+.cover::before {
+  content: "";
+  position: absolute;
+  inset: 12px;
+  border: 1px solid rgba(214,179,106,.5);
+  z-index: 1;
+  pointer-events: none;
+}
+
+.cover img {
+  position: absolute;
+  inset: 0;
   width: 100%;
   height: 100%;
   object-fit: cover;
-  display: block;
+  z-index: 2;
 }
 
-.cover-placeholder {
-  position: absolute;
-  inset: 0;
-  display: grid;
-  place-items: center;
+.cover-fallback {
+  text-align: center;
   color: var(--gold);
+  position: relative;
+  z-index: 0;
+}
+
+.cover-fallback .symbol {
+  font-family: Georgia, serif;
+  font-size: 68px;
+  line-height: 1.4;
+}
+
+.cover-fallback strong {
+  display: block;
+  font-size: 20px;
+}
+
+.cover-fallback small {
+  display: block;
+  direction: ltr;
+  letter-spacing: 3px;
+  font-size: 9px;
+  color: #b9a67c;
+  margin-top: 8px;
+}
+
+.song-info {
+  padding: 15px 5px 5px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+}
+
+.song-info h3 {
+  font-size: 16px;
+  margin: 0;
+}
+
+.song-info p {
+  font-size: 11px;
+  color: var(--muted);
+  margin: 3px 0 0;
+}
+
+.play-song {
+  width: 43px;
+  height: 43px;
+  flex-shrink: 0;
+  border: 1px solid var(--gold);
+  border-radius: 50%;
+  background: transparent;
+  color: var(--gold);
+  cursor: pointer;
+  transition: .2s;
+}
+
+.play-song:hover, .play-song.active {
+  background: var(--gold);
+  color: #090909;
+}
+
+.about-section {
+  background:
+    radial-gradient(ellipse at 20% 50%, rgba(214,179,106,.07), transparent 50%),
+    #090909;
+}
+
+.about-box {
+  max-width: 850px;
+  margin: auto;
+  padding: 45px;
+  border: 1px solid var(--border);
+  text-align: center;
+  background: rgba(255,255,255,.018);
+}
+
+.about-box .big-mark {
+  color: var(--gold);
+  font-family: Georgia, serif;
   font-size: 55px;
 }
 
-.track-number {
+.about-box h3 {
   color: var(--gold);
-  font-size: 11px;
-  margin-top: 15px;
+  font-size: 23px;
+  margin: 0;
 }
 
-.music-card h3 {
-  font-size: 20px;
-  margin: 3px 0 12px;
+.about-box p {
+  color: #aaa59a;
+  line-height: 2.3;
+  font-size: 15px;
 }
 
-.music-card audio {
-  width: 100%;
+.signature {
+  color: var(--gold);
+  direction: ltr;
+  letter-spacing: 4px;
+  margin-top: 25px;
+  font-family: Georgia, serif;
+}
+
+.player {
+  position: fixed;
+  bottom: 0;
+  left: 0;
+  right: 0;
+  z-index: 50;
+  background: rgba(13,13,13,.97);
+  border-top: 1px solid rgba(214,179,106,.55);
+  backdrop-filter: blur(16px);
+  padding: 12px 0;
+}
+
+.player-inner {
+  width: min(1160px, 91%);
+  margin: auto;
+  display: grid;
+  grid-template-columns: 1fr auto 1fr;
+  align-items: center;
+  gap: 20px;
+}
+
+.now-playing strong {
+  display: block;
+  font-size: 13px;
+  color: var(--gold-light);
+}
+
+.now-playing small {
+  font-size: 10px;
+  color: var(--muted);
+}
+
+.controls {
+  display: flex;
+  align-items: center;
+  gap: 15px;
+}
+
+.control {
+  border: 0;
+  background: none;
+  color: var(--white);
+  cursor: pointer;
+  font-size: 19px;
+}
+
+.control.main {
+  background: var(--gold);
+  color: #090909;
+  width: 42px;
   height: 42px;
-  margin-top: 8px;
+  border-radius: 50%;
+  font-size: 16px;
 }
 
-.music-card audio::-webkit-media-controls-panel {
-  background: #e7d5b5;
+.progress-area {
+  display: flex;
+  align-items: center;
+  gap: 9px;
+  color: var(--muted);
+  font-size: 10px;
 }
 
-.about {
-  padding: 35px;
-  border-radius: 18px;
-  background: linear-gradient(120deg,#201a12,#17191e);
-  border: 1px solid #65502e;
-  margin-bottom: 60px;
+input[type="range"] {
+  width: 100%;
+  accent-color: var(--gold);
+  cursor: pointer;
 }
-
-.about h2 {
-  color: var(--gold);
-  margin-bottom: 12px;
-}
-
-.about p { color: #c6c1b8; }
 
 footer {
   text-align: center;
-  background: #07080a;
-  border-top: 1px solid #49381f;
-  padding: 35px 15px;
-}
-
-.footer-logo {
-  color: var(--gold);
-  font-size: 23px;
-  font-weight: 900;
-}
-
-footer p {
-  color: #96918a;
+  padding: 35px 15px 120px;
+  border-top: 1px solid var(--border);
+  color: #77736a;
   font-size: 12px;
-  margin-top: 8px;
 }
 
-@media(max-width:650px) {
-  .topbar {
-    flex-direction: column;
-  }
-
-  nav {
-    gap: 17px;
-    flex-wrap: wrap;
-    justify-content: center;
-  }
-
-  .hero {
-    min-height: 340px;
-    padding: 55px 20px;
-    align-items: center;
-    text-align: center;
-  }
-
-  .section-heading {
-    flex-direction: column;
-    align-items: flex-start;
-  }
-
-  .music-grid {
-    grid-template-columns: repeat(2,minmax(0,1fr));
-    gap: 12px;
-  }
-
-  .music-card { padding: 10px; }
-  .music-card h3 { font-size: 15px; }
-  .about { padding: 22px; }
+footer strong {
+  color: var(--gold);
+  letter-spacing: 3px;
+  direction: ltr;
+  display: inline-block;
 }
 
-@media(max-width:360px) {
+@media (max-width: 760px) {
+  .nav {
+    flex-direction: column;
+    padding: 13px 0;
+  }
+
+  .nav-links {
+    gap: 20px;
+    font-size: 12px;
+  }
+
+  .hero { min-height: 570px; }
+
+  .music-grid { grid-template-columns: repeat(2, 1fr); }
+
+  .about-box { padding: 25px 18px; }
+
+  .player-inner {
+    grid-template-columns: 1fr auto;
+    gap: 8px;
+  }
+
+  .progress-area {
+    grid-column: 1 / -1;
+    grid-row: 2;
+  }
+}
+
+@media (max-width: 430px) {
   .music-grid { grid-template-columns: 1fr; }
+  .song-card { max-width: 360px; width: 100%; margin: auto; }
+  .hero-description { font-size: 14px; }
+  .hero-actions { align-items: stretch; }
 }
 </style>
 </head>
 
 <body>
+<div class="gold-line"></div>
 
 <header>
-  <div class="topbar">
+  <div class="container nav">
     <a class="logo" href="#home">
       میثم مردانی
-      <small>MAYSAM MARDANI</small>
+      <small>OFFICIAL WEBSITE</small>
     </a>
-    <nav>
-      <a href="#home">خانه</a>
-      <a href="#songs">آهنگ‌ها</a>
-      <a href="#about">درباره من</a>
-    </nav>
-  </div>
 
-  <div class="hero" id="home">
-    <div class="eyebrow">وب‌سایت موسیقی میثم مردانی</div>
-    <h1>دنیای موسیقی<br><span>میثم مردانی</span></h1>
-    <p>
-      به دنیای آهنگ‌ها و نغمه‌های میثم مردانی خوش آمدید.
-      اینجا می‌توانید مجموعه آهنگ‌ها را بشنوید.
-    </p>
-    <a class="hero-button" href="#songs">شنیدن آهنگ‌ها ←</a>
+    <nav class="nav-links">
+      <a href="#home">خانه</a>
+      <a href="#music">موسیقی</a>
+      <a href="#about">درباره هنرمند</a>
+    </nav>
   </div>
 </header>
 
-<main class="container">
+<main>
+  <section class="hero" id="home">
+    <div class="container">
+      <div class="hero-content">
+        <div class="hero-kicker">OFFICIAL ARTIST WEBSITE</div>
 
-  <section class="section" id="songs">
-    <div class="section-heading">
-      <div>
-        <h2>مجموعه <span>آهنگ‌ها</span></h2>
-        <p>آهنگ‌های میثم مردانی</p>
+        <h1>میثم <span>مردانی</span></h1>
+
+        <div class="english-name">MEYSAM MARDANI</div>
+
+        <p class="hero-description">
+          دنیایی از موسیقی، احساس و هنر.
+          به صفحه رسمی میثم مردانی خوش آمدید؛
+          جایی برای شنیدن آثار و همراه شدن با موسیقی.
+        </p>
+
+        <div class="hero-actions">
+          <a class="primary-button" href="#music">▶ شنیدن آثار</a>
+          <a class="outline-button" href="#about">درباره هنرمند</a>
+        </div>
+
+        <div class="hero-bottom">MUSIC IS A FEELING</div>
       </div>
-      <p>۵ قطعه موسیقی</p>
-    </div>
-
-    <div class="music-grid">
-
-      <article class="music-card">
-        <div class="cover-box">
-          <img class="cover" src="cover1.jpg" alt="کاور بانو"
-          onerror="this.style.display='none'">
-          <div class="cover-placeholder">♫</div>
-        </div>
-        <div class="track-number">TRACK 01</div>
-        <h3>بانو</h3>
-        <audio controls preload="none">
-          <source src="song1.mp3" type="audio/mpeg">
-        </audio>
-      </article>
-
-      <article class="music-card">
-        <div class="cover-box">
-          <img class="cover" src="cover2.jpg" alt="کاور حاکم کوت"
-          onerror="this.style.display='none'">
-          <div class="cover-placeholder">♫</div>
-        </div>
-        <div class="track-number">TRACK 02</div>
-        <h3>حاکم کوت</h3>
-        <audio controls preload="none">
-          <source src="song2.mp3" type="audio/mpeg">
-        </audio>
-      </article>
-
-      <article class="music-card">
-        <div class="cover-box">
-          <img class="cover" src="cover3.jpg" alt="کاور نازک نارنجی"
-          onerror="this.style.display='none'">
-          <div class="cover-placeholder">♫</div>
-        </div>
-        <div class="track-number">TRACK 03</div>
-        <h3>نازک نارنجی</h3>
-        <audio controls preload="none">
-          <source src="song3.mp3" type="audio/mpeg">
-        </audio>
-      </article>
-
-      <article class="music-card">
-        <div class="cover-box">
-          <img class="cover" src="cover4.jpg" alt="کاور آهنگ قاضی"
-          onerror="this.style.display='none'">
-          <div class="cover-placeholder">♫</div>
-        </div>
-        <div class="track-number">TRACK 04</div>
-        <h3>آهنگ قاضی</h3>
-        <audio controls preload="none">
-          <source src="song4.mp3" type="audio/mpeg">
-        </audio>
-      </article>
-
-      <article class="music-card">
-        <div class="cover-box">
-          <img class="cover" src="cover5.jpg" alt="کاور کاچاق چی"
-          onerror="this.style.display='none'">
-          <div class="cover-placeholder">♫</div>
-        </div>
-        <div class="track-number">TRACK 05</div>
-        <h3>کاچاق چی</h3>
-        <audio controls preload="none">
-          <source src="song5.mp3" type="audio/mpeg">
-        </audio>
-      </article>
-
     </div>
   </section>
 
-  <section class="about" id="about">
-    <h2>درباره میثم مردانی</h2>
-    <p>
-      به وب‌سایت موسیقی میثم مردانی خوش آمدید.
-      این وب‌سایت برای معرفی و شنیدن مجموعه آهنگ‌ها
-      و نغمه‌های موسیقی ساخته شده است.
-    </p>
-    <p>از همراهی شما سپاسگزاریم.</p>
+  <section class="music-section" id="music">
+    <div class="container">
+      <div class="section-heading">
+        <small>THE OFFICIAL COLLECTION</small>
+        <h2>آثار موسیقی</h2>
+        <p>مجموعه‌ای از آهنگ‌های میثم مردانی</p>
+        <div class="section-line"></div>
+      </div>
+
+      <div class="music-grid" id="musicGrid"></div>
+    </div>
   </section>
 
+  <section class="about-section" id="about">
+    <div class="container">
+      <div class="section-heading">
+        <small>ABOUT THE ARTIST</small>
+        <h2>درباره میثم مردانی</h2>
+        <div class="section-line"></div>
+      </div>
+
+      <div class="about-box">
+        <div class="big-mark">M</div>
+        <h3>میثم مردانی</h3>
+
+        <p>
+          این وب‌سایت فضای رسمی معرفی آثار موسیقی و دنیای هنری
+          میثم مردانی است. موسیقی، زبان احساس و راهی برای
+          به‌اشتراک‌گذاشتن نگاه هنری و فرهنگی است.
+        </p>
+
+        <div class="signature">MEYSAM MARDANI</div>
+      </div>
+    </div>
+  </section>
 </main>
 
 <footer>
-  <div class="footer-logo">MEYSAM MARDANI</div>
-  <p>وب‌سایت رسمی موسیقی میثم مردانی</p>
-  <p>© 2026 MAYSAM MARDANI</p>
+  <strong>MEYSAM MARDANI</strong>
+  <p>© تمامی حقوق این وب‌سایت محفوظ است.</p>
 </footer>
+
+<div class="player">
+  <div class="player-inner">
+    <div class="now-playing">
+      <strong id="currentTitle">یک آهنگ انتخاب کن</strong>
+      <small>MEYSAM MARDANI</small>
+    </div>
+
+    <div class="controls">
+      <button class="control" id="prevBtn" aria-label="آهنگ قبلی">⏮</button>
+      <button class="control main" id="playBtn" aria-label="پخش">▶</button>
+      <button class="control" id="nextBtn" aria-label="آهنگ بعدی">⏭</button>
+    </div>
+
+    <div class="progress-area">
+      <span id="currentTime">0:00</span>
+      <input id="progress" type="range" min="0" max="100" value="0">
+      <span id="duration">0:00</span>
+    </div>
+  </div>
+</div>
+
+<audio id="audio"></audio>
+
+<script>
+const songs = [
+  { title: "بانو", file: "song1.mp3", cover: "cover1.jpg" },
+  { title: "حاکم کوت", file: "song2.mp3", cover: "cover2.jpg" },
+  { title: "نازک نارنجی", file: "song3.mp3", cover: "cover3.jpg" },
+  { title: "آهنگ قاضی", file: "song4.mp3", cover: "cover4.jpg" },
+  { title: "کاچاق چی", file: "song5.mp3", cover: "cover5.jpg" }
+];
+
+const grid = document.getElementById("musicGrid");
+const audio = document.getElementById("audio");
+const playBtn = document.getElementById("playBtn");
+const title = document.getElementById("currentTitle");
+const progress = document.getElementById("progress");
+const currentTime = document.getElementById("currentTime");
+const duration = document.getElementById("duration");
+
+let currentIndex = -1;
+
+function renderSongs() {
+  grid.innerHTML = songs.map((song, index) => `
+    <article class="song-card">
+      <div class="cover">
+        <div class="cover-fallback">
+          <div class="symbol">M</div>
+          <strong>${song.title}</strong>
+          <small>MEYSAM MARDANI</small>
+        </div>
+        <img src="${song.cover}" alt="جلد ${song.title}"
+          onerror="this.style.display='none'">
+      </div>
+
+      <div class="song-info">
+        <div>
+          <h3>${song.title}</h3>
+          <p>اثر میثم مردانی</p>
+        </div>
+
+        <button class="play-song" data-index="${index}"
+          aria-label="پخش ${song.title}">▶</button>
+      </div>
+    </article>
+  `).join("");
+
+  grid.querySelectorAll(".play-song").forEach(button => {
+    button.addEventListener("click", () => {
+      playSong(Number(button.dataset.index));
+    });
+  });
+}
+
+function playSong(index) {
+  if (index < 0 || index >= songs.length) return;
+
+  currentIndex = index;
+  audio.src = songs[index].file;
+  title.textContent = songs[index].title;
+
+  audio.play().then(updateButtons).catch(() => {
+    updateButtons();
+    alert("فایل آهنگ پیدا نشد یا قابل پخش نیست. نام فایل را بررسی کن.");
+  });
+
+  updateButtons();
+}
+
+function updateButtons() {
+  playBtn.textContent = audio.paused ? "▶" : "Ⅱ";
+
+  document.querySelectorAll(".play-song").forEach((button, index) => {
+    const active = index === currentIndex && !audio.paused;
+    button.textContent = active ? "Ⅱ" : "▶";
+    button.classList.toggle("active", active);
+  });
+}
+
+playBtn.addEventListener("click", () => {
+  if (currentIndex === -1) {
+    playSong(0);
+  } else if (audio.paused) {
+    audio.play().then(updateButtons).catch(updateButtons);
+  } else {
+    audio.pause();
+    updateButtons();
+  }
+});
+
+document.getElementById("nextBtn").addEventListener("click", () => {
+  playSong((currentIndex + 1) % songs.length);
+});
+
+document.getElementById("prevBtn").addEventListener("click", () => {
+  playSong((currentIndex - 1 + songs.length) % songs.length);
+});
+
+audio.addEventListener("timeupdate", () => {
+  if (!Number.isFinite(audio.duration) || audio.duration <= 0) return;
+
+  progress.value = (audio.currentTime / audio.duration) * 100;
+  currentTime.textContent = formatTime(audio.currentTime);
+  duration.textContent = formatTime(audio.duration);
+});
+
+progress.addEventListener("input", () => {
+  if (Number.isFinite(audio.duration) && audio.duration > 0) {
+    audio.currentTime = (progress.value / 100) * audio.duration;
+  }
+});
+
+audio.addEventListener("ended", () => {
+  if (currentIndex < songs.length - 1) {
+    playSong(currentIndex + 1);
+  } else {
+    updateButtons();
+  }
+});
+
+audio.addEventListener("pause", updateButtons);
+audio.addEventListener("play", updateButtons);
+
+function formatTime(seconds) {
+  if (!Number.isFinite(seconds)) return "0:00";
+  const minutes = Math.floor(seconds / 60);
+  const secs = Math.floor(seconds % 60);
+  return minutes + ":" + String(secs).padStart(2, "0");
+}
+
+renderSongs();
+</script>
 
 </body>
 </html>
