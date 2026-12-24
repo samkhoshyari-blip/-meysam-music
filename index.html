@@ -2,343 +2,334 @@
 <!DOCTYPE html>
 <html lang="fa" dir="rtl">
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <meta name="description" content="وب‌سایت رسمی میثم مردانی، هنرمند موسیقی لَک">
-  <title>میثم مردانی | MEYSAM MARDANI</title>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="description" content="وب‌سایت رسمی میثم مردانی">
+<title>میثم مردانی | MEYSAM MARDANI</title>
 
-  <style>
-    * {
-      box-sizing: border-box;
-    }
+<style>
+* {
+  box-sizing: border-box;
+}
 
-    html {
-      scroll-behavior: smooth;
-    }
+html {
+  scroll-behavior: smooth;
+}
 
-    body {
-      margin: 0;
-      background: #080808;
-      color: #f5f0e5;
-      font-family: Tahoma, Arial, sans-serif;
-      line-height: 1.8;
-    }
+body {
+  margin: 0;
+  background: #080808;
+  color: #f5f0e5;
+  font-family: Tahoma, Arial, sans-serif;
+  line-height: 1.8;
+}
 
-    a {
-      color: inherit;
-      text-decoration: none;
-    }
+header {
+  background: #101010;
+  border-bottom: 1px solid #b99343;
+  padding: 18px 7%;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 12px;
+}
 
-    header {
-      background: #101010;
-      border-bottom: 1px solid #b99343;
-      padding: 18px 7%;
-      display: flex;
-      justify-content: space-between;
-      align-items: center;
-      flex-wrap: wrap;
-      gap: 12px;
-    }
+.logo {
+  color: #d6ad55;
+  font-size: 23px;
+  font-weight: bold;
+}
 
-    .logo {
-      color: #d6ad55;
-      font-size: 23px;
-      font-weight: bold;
-    }
+nav {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 20px;
+}
 
-    nav {
-      display: flex;
-      flex-wrap: wrap;
-      gap: 20px;
-    }
+nav a {
+  color: #eee;
+  text-decoration: none;
+}
 
-    nav a {
-      color: #eee;
-      transition: color .2s;
-    }
+nav a:hover {
+  color: #d6ad55;
+}
 
-    nav a:hover {
-      color: #d6ad55;
-    }
+.hero {
+  min-height: 480px;
+  padding: 55px 8%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 55px;
+  flex-wrap: wrap;
+  background: radial-gradient(ellipse at center, #292011 0%, #080808 70%);
+}
 
-    .hero {
-      min-height: 480px;
-      padding: 55px 8%;
-      display: flex;
-      align-items: center;
-      justify-content: center;
-      gap: 55px;
-      flex-wrap: wrap;
-      background:
-        radial-gradient(ellipse at center, #292011 0%, #080808 70%);
-    }
+.hero-text {
+  flex: 1 1 280px;
+  text-align: center;
+}
 
-    .hero-text {
-      flex: 1 1 280px;
-      text-align: center;
-    }
+.hero-text h1 {
+  color: #e2bd69;
+  font-size: clamp(30px, 5vw, 48px);
+  margin: 0 0 12px;
+}
 
-    .hero-text h1 {
-      color: #e2bd69;
-      font-size: clamp(30px, 5vw, 48px);
-      margin: 0 0 12px;
-    }
+.hero-text h2 {
+  color: white;
+  font-size: 20px;
+  direction: ltr;
+}
 
-    .hero-text h2 {
-      color: #fff;
-      font-size: 20px;
-      direction: ltr;
-      margin: 0 0 20px;
-    }
+.hero-text p {
+  color: #c9c1b2;
+  font-size: 17px;
+}
 
-    .hero-text p {
-      color: #c9c1b2;
-      font-size: 17px;
-    }
+/* قاب عکس هنرمند */
+.artist-photo {
+  display: block;
+  width: 300px;
+  max-width: 100%;
+  height: auto;
+  object-fit: contain;
+  object-position: center;
+  padding: 5px;
+  background: #080808;
+  border: 3px solid #d6ad55;
+  border-radius: 18px;
+  box-shadow: 0 0 35px #d6ad5540;
+  margin: 0 auto;
+}
 
-    .artist-photo {
-      display: block;
-      width: 300px;
-      max-width: 100%;
-      height: 380px;
-      object-fit: contain;
-      object-position: center;
-      padding: 8px;
-      background: #080808;
-      border: 3px solid #d6ad55;
-      border-radius: 18px;
-      box-shadow: 0 0 35px #d6ad5540;
-      margin: 0 auto;
-    }
+.section {
+  padding: 55px 7%;
+  text-align: center;
+}
 
-    .section {
-      padding: 55px 7%;
-      text-align: center;
-    }
+.section-title {
+  color: #d6ad55;
+  font-size: 29px;
+  margin: 0 0 30px;
+}
 
-    .section-title {
-      color: #d6ad55;
-      font-size: 29px;
-      margin: 0 0 30px;
-    }
+.songs {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(210px, 1fr));
+  gap: 24px;
+  max-width: 1100px;
+  margin: auto;
+}
 
-    .songs {
-      display: grid;
-      grid-template-columns: repeat(auto-fit, minmax(210px, 1fr));
-      gap: 24px;
-      max-width: 1100px;
-      margin: auto;
-    }
+.song-card {
+  background: #151515;
+  border: 1px solid #59451f;
+  border-radius: 16px;
+  padding: 15px;
+  transition: transform .2s, border-color .2s;
+}
 
-    .song-card {
-      background: #151515;
-      border: 1px solid #59451f;
-      border-radius: 16px;
-      padding: 15px;
-      transition: transform .2s, border-color .2s;
-    }
+.song-card:hover {
+  transform: translateY(-5px);
+  border-color: #e2bd69;
+}
 
-    .song-card:hover {
-      transform: translateY(-5px);
-      border-color: #e2bd69;
-    }
+.song-cover {
+  display: block;
+  width: 100%;
+  height: 210px;
+  object-fit: contain;
+  object-position: center;
+  background: #080808;
+  border-radius: 10px;
+  margin-bottom: 12px;
+}
 
-    .song-cover {
-      display: block;
-      width: 100%;
-      height: 210px;
-      object-fit: contain;
-      object-position: center;
-      background: #080808;
-      border-radius: 10px;
-      margin-bottom: 12px;
-    }
+.song-card h3 {
+  color: #e2bd69;
+  margin: 8px 0 14px;
+}
 
-    .song-card h3 {
-      color: #e2bd69;
-      margin: 8px 0 14px;
-    }
+audio {
+  width: 100%;
+  margin: 8px 0;
+}
 
-    audio {
-      width: 100%;
-      margin: 8px 0;
-    }
+.download-btn {
+  display: inline-block;
+  margin-top: 10px;
+  padding: 8px 18px;
+  border-radius: 25px;
+  background: #d6ad55;
+  color: #111;
+  font-weight: bold;
+  text-decoration: none;
+}
 
-    .download-btn {
-      display: inline-block;
-      margin-top: 10px;
-      padding: 8px 18px;
-      border-radius: 25px;
-      background: #d6ad55;
-      color: #111;
-      font-weight: bold;
-    }
+.download-btn:hover {
+  background: #f0d28b;
+}
 
-    .download-btn:hover {
-      background: #f0d28b;
-    }
+.about {
+  max-width: 800px;
+  margin: auto;
+  color: #d1c9ba;
+  font-size: 17px;
+}
 
-    .about {
-      max-width: 800px;
-      margin: auto;
-      color: #d1c9ba;
-      font-size: 17px;
-    }
+footer {
+  text-align: center;
+  padding: 25px 15px;
+  background: #101010;
+  border-top: 1px solid #59451f;
+  color: #bca46e;
+}
 
-    footer {
-      text-align: center;
-      padding: 25px 15px;
-      background: #101010;
-      border-top: 1px solid #59451f;
-      color: #bca46e;
-    }
+/* تنظیمات گوشی */
+@media (max-width: 650px) {
+  header {
+    flex-direction: column;
+    gap: 12px;
+  }
 
-    @media (max-width: 650px) {
-      header {
-        flex-direction: column;
-        gap: 12px;
-      }
+  nav {
+    justify-content: center;
+    gap: 14px;
+  }
 
-      nav {
-        justify-content: center;
-        gap: 14px;
-      }
+  nav a {
+    font-size: 14px;
+  }
 
-      nav a {
-        font-size: 14px;
-      }
+  .hero {
+    padding: 35px 15px;
+    flex-direction: column;
+    gap: 25px;
+  }
 
-      .hero {
-        padding: 35px 15px;
-        flex-direction: column;
-        gap: 25px;
-      }
+  .artist-photo {
+    width: 100%;
+    max-width: 320px;
+    height: auto;
+    object-fit: contain;
+    padding: 5px;
+    margin: 0 auto;
+  }
 
-      .artist-photo {
-        display: block;
-        width: 100%;
-        max-width: 320px;
-        height: auto;
-        object-fit: contain;
-        object-position: center;
-        padding: 6px;
-        margin: 0 auto;
-      }
+  .hero-text {
+    width: 100%;
+  }
 
-      .hero-text {
-        width: 100%;
-      }
+  .song-cover {
+    height: 200px;
+  }
 
-      .song-cover {
-        height: 200px;
-        object-fit: contain;
-      }
-
-      .section {
-        padding: 40px 15px;
-      }
-    }
-  </style>
+  .section {
+    padding: 40px 15px;
+  }
+}
+</style>
 </head>
 
 <body>
 
-  <header>
-    <div class="logo">میثم مردانی</div>
+<header>
+  <div class="logo">میثم مردانی</div>
+  <nav>
+    <a href="#home">خانه</a>
+    <a href="#songs">آهنگ‌ها</a>
+    <a href="#about">درباره من</a>
+  </nav>
+</header>
 
-    <nav>
-      <a href="#home">خانه</a>
-      <a href="#songs">آهنگ‌ها</a>
-      <a href="#about">درباره من</a>
-    </nav>
-  </header>
+<section class="hero" id="home">
 
-  <section class="hero" id="home">
+  <div class="hero-text">
+    <h1>میثم مردانی</h1>
+    <h2>MEYSAM MARDANI</h2>
+    <p>هنر، صدا و موسیقی لَک</p>
+    <p>به وب‌سایت رسمی من خوش آمدید.</p>
+  </div>
 
-    <div class="hero-text">
-      <h1>میثم مردانی</h1>
-      <h2>MEYSAM MARDANI</h2>
-      <p>هنر، صدا و موسیقی لَک</p>
-      <p>به وب‌سایت رسمی من خوش آمدید.</p>
+  <img
+    class="artist-photo"
+    src="meysam-new.jpg"
+    alt="عکس میثم مردانی"
+  >
+
+</section>
+
+<section class="section" id="songs">
+  <h2 class="section-title">آهنگ‌های من</h2>
+
+  <div class="songs">
+
+    <div class="song-card">
+      <img class="song-cover" src="cover1.jpg" alt="کاور بانو">
+      <h3>بانو</h3>
+      <audio controls preload="none">
+        <source src="song1.mp3" type="audio/mpeg">
+      </audio>
+      <a class="download-btn" href="song1.mp3" download>⬇ دانلود</a>
     </div>
 
-    <img
-      class="artist-photo"
-      src="meysam-new.jpg"
-      alt="عکس میثم مردانی"
-    >
-
-  </section>
-
-  <section class="section" id="songs">
-    <h2 class="section-title">آهنگ‌های من</h2>
-
-    <div class="songs">
-
-      <div class="song-card">
-        <img class="song-cover" src="cover1.jpg" alt="کاور آهنگ بانو">
-        <h3>بانو</h3>
-        <audio controls preload="none">
-          <source src="song1.mp3" type="audio/mpeg">
-        </audio>
-        <a class="download-btn" href="song1.mp3" download>⬇ دانلود</a>
-      </div>
-
-      <div class="song-card">
-        <img class="song-cover" src="cover2.jpg" alt="کاور آهنگ حاکم کوت">
-        <h3>حاکم کوت</h3>
-        <audio controls preload="none">
-          <source src="song2.mp3" type="audio/mpeg">
-        </audio>
-        <a class="download-btn" href="song2.mp3" download>⬇ دانلود</a>
-      </div>
-
-      <div class="song-card">
-        <img class="song-cover" src="cover3.jpg" alt="کاور آهنگ نازک نارنجی">
-        <h3>نازک نارنجی</h3>
-        <audio controls preload="none">
-          <source src="song3.mp3" type="audio/mpeg">
-        </audio>
-        <a class="download-btn" href="song3.mp3" download>⬇ دانلود</a>
-      </div>
-
-      <div class="song-card">
-        <img class="song-cover" src="cover4.jpg" alt="کاور آهنگ قاضی">
-        <h3>آهنگ قاضی</h3>
-        <audio controls preload="none">
-          <source src="song4.mp3" type="audio/mpeg">
-        </audio>
-        <a class="download-btn" href="song4.mp3" download>⬇ دانلود</a>
-      </div>
-
-      <div class="song-card">
-        <img class="song-cover" src="cover5.jpg" alt="کاور آهنگ کاچاق چی">
-        <h3>کاچاق چی</h3>
-        <audio controls preload="none">
-          <source src="song5.mp3" type="audio/mpeg">
-        </audio>
-        <a class="download-btn" href="song5.mp3" download>⬇ دانلود</a>
-      </div>
-
+    <div class="song-card">
+      <img class="song-cover" src="cover2.jpg" alt="کاور حاکم کوت">
+      <h3>حاکم کوت</h3>
+      <audio controls preload="none">
+        <source src="song2.mp3" type="audio/mpeg">
+      </audio>
+      <a class="download-btn" href="song2.mp3" download>⬇ دانلود</a>
     </div>
-  </section>
 
-  <section class="section" id="about">
-    <h2 class="section-title">درباره میثم مردانی</h2>
-
-    <div class="about">
-      <p>
-        میثم مردانی، هنرمند موسیقی لَک.
-        این وب‌سایت برای معرفی آثار موسیقی،
-        انتشار آهنگ‌ها و ارتباط با علاقه‌مندان ساخته شده است.
-      </p>
+    <div class="song-card">
+      <img class="song-cover" src="cover3.jpg" alt="کاور نازک نارنجی">
+      <h3>نازک نارنجی</h3>
+      <audio controls preload="none">
+        <source src="song3.mp3" type="audio/mpeg">
+      </audio>
+      <a class="download-btn" href="song3.mp3" download>⬇ دانلود</a>
     </div>
-  </section>
 
-  <footer>
-    <p>© تمامی حقوق برای میثم مردانی محفوظ است.</p>
-    <p>MEYSAM MARDANI</p>
-  </footer>
+    <div class="song-card">
+      <img class="song-cover" src="cover4.jpg" alt="کاور آهنگ قاضی">
+      <h3>آهنگ قاضی</h3>
+      <audio controls preload="none">
+        <source src="song4.mp3" type="audio/mpeg">
+      </audio>
+      <a class="download-btn" href="song4.mp3" download>⬇ دانلود</a>
+    </div>
+
+    <div class="song-card">
+      <img class="song-cover" src="cover5.jpg" alt="کاور کاچاق چی">
+      <h3>کاچاق چی</h3>
+      <audio controls preload="none">
+        <source src="song5.mp3" type="audio/mpeg">
+      </audio>
+      <a class="download-btn" href="song5.mp3" download>⬇ دانلود</a>
+    </div>
+
+  </div>
+</section>
+
+<section class="section" id="about">
+  <h2 class="section-title">درباره میثم مردانی</h2>
+  <div class="about">
+    <p>
+      میثم مردانی، هنرمند موسیقی لَک.
+      این وب‌سایت برای معرفی آثار موسیقی،
+      انتشار آهنگ‌ها و ارتباط با علاقه‌مندان ساخته شده است.
+    </p>
+  </div>
+</section>
+
+<footer>
+  <p>© تمامی حقوق برای میثم مردانی محفوظ است.</p>
+  <p>MEYSAM MARDANI</p>
+</footer>
 
 </body>
 </html>
