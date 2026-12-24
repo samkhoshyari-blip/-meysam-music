@@ -2,23 +2,21 @@
 <!DOCTYPE html>
 <html lang="fa" dir="rtl">
 <head>
-  <meta name="google-site-verification" content="7RDka24ALt6aMpLUJHEvTAInvIlETMwrguEasx-JKuQ" />
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <meta name="theme-color" content="#090909">
-<meta name="description" content="وب‌سایت رسمی میثم مردانی؛ آثار موسیقی و دنیای هنری او.">
-<title>MEYSAM MARDANI | Official Website</title>
+<meta name="description" content="وب‌سایت رسمی میثم مردانی؛ موسیقی، هنر و آثار اختصاصی.">
+<title>میثم مردانی | MEYSAM MARDANI</title>
 
 <style>
 :root {
   --black: #090909;
   --panel: #151515;
-  --panel2: #1d1b18;
   --gold: #d6b36a;
   --gold-light: #f0d99c;
   --white: #f6f2e9;
   --muted: #99958b;
-  --border: rgba(214,179,106,.22);
+  --border: rgba(214,179,106,.25);
 }
 
 * { box-sizing: border-box; }
@@ -54,7 +52,7 @@ header {
   position: sticky;
   top: 0;
   z-index: 20;
-  background: rgba(9,9,9,.93);
+  background: rgba(9,9,9,.95);
   backdrop-filter: blur(16px);
   border-bottom: 1px solid var(--border);
 }
@@ -71,7 +69,6 @@ header {
   color: var(--gold);
   font-size: 19px;
   font-weight: bold;
-  letter-spacing: 1px;
 }
 
 .logo small {
@@ -90,10 +87,6 @@ header {
   color: #bdb8ae;
 }
 
-.nav-links a {
-  transition: .25s;
-}
-
 .nav-links a:hover { color: var(--gold); }
 
 .hero {
@@ -104,8 +97,7 @@ header {
   overflow: hidden;
   background:
     radial-gradient(ellipse at 70% 40%, rgba(214,179,106,.12), transparent 38%),
-    radial-gradient(ellipse at 10% 80%, rgba(214,179,106,.06), transparent 35%),
-    linear-gradient(135deg, #090909, #14120e 55%, #090909);
+    linear-gradient(135deg, #090909, #17140f 55%, #090909);
 }
 
 .hero::before {
@@ -122,23 +114,10 @@ header {
     0 0 0 70px rgba(214,179,106,.018);
 }
 
-.hero::after {
-  content: "M";
-  position: absolute;
-  left: 8%;
-  top: 50%;
-  transform: translateY(-50%);
-  font-family: Georgia, serif;
-  font-size: clamp(240px, 35vw, 460px);
-  font-weight: bold;
-  color: rgba(214,179,106,.035);
-  pointer-events: none;
-}
-
 .hero-content {
   position: relative;
   z-index: 2;
-  padding: 100px 0;
+  padding: 75px 0;
 }
 
 .hero-kicker {
@@ -149,10 +128,31 @@ header {
   text-align: right;
 }
 
+/* تصویر اصلی هنرمند */
+.artist-photo {
+  width: 230px;
+  height: 230px;
+  margin: 28px 0;
+  border: 3px solid var(--gold);
+  border-radius: 50%;
+  padding: 6px;
+  background: #111;
+  box-shadow: 0 0 35px rgba(214,179,106,.22);
+  overflow: hidden;
+}
+
+.artist-photo img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  border-radius: 50%;
+  display: block;
+}
+
 .hero h1 {
-  font-size: clamp(50px, 9vw, 105px);
-  line-height: 1.25;
-  margin: 15px 0 0;
+  font-size: clamp(48px, 9vw, 95px);
+  line-height: 1.3;
+  margin: 10px 0 0;
   font-weight: 900;
 }
 
@@ -172,7 +172,7 @@ header {
   max-width: 550px;
   color: #aaa59a;
   font-size: 16px;
-  margin: 28px 0;
+  margin: 25px 0;
 }
 
 .hero-actions {
@@ -214,7 +214,7 @@ header {
 }
 
 .hero-bottom {
-  margin-top: 75px;
+  margin-top: 55px;
   display: flex;
   align-items: center;
   gap: 15px;
@@ -222,7 +222,6 @@ header {
   font-size: 11px;
   letter-spacing: 3px;
   direction: ltr;
-  justify-content: flex-start;
 }
 
 .hero-bottom::before {
@@ -232,7 +231,7 @@ header {
   background: var(--gold);
 }
 
-section { padding: 100px 0; }
+section { padding: 95px 0; }
 
 .section-heading {
   text-align: center;
@@ -321,14 +320,11 @@ section { padding: 100px 0; }
 .cover-fallback {
   text-align: center;
   color: var(--gold);
-  position: relative;
-  z-index: 0;
 }
 
 .cover-fallback .symbol {
   font-family: Georgia, serif;
   font-size: 68px;
-  line-height: 1.4;
 }
 
 .cover-fallback strong {
@@ -342,7 +338,6 @@ section { padding: 100px 0; }
   letter-spacing: 3px;
   font-size: 9px;
   color: #b9a67c;
-  margin-top: 8px;
 }
 
 .song-info {
@@ -373,7 +368,6 @@ section { padding: 100px 0; }
   background: transparent;
   color: var(--gold);
   cursor: pointer;
-  transition: .2s;
 }
 
 .play-song:hover, .play-song.active {
@@ -517,7 +511,12 @@ footer strong {
     font-size: 12px;
   }
 
-  .hero { min-height: 570px; }
+  .hero { min-height: 600px; }
+
+  .artist-photo {
+    width: 180px;
+    height: 180px;
+  }
 
   .music-grid { grid-template-columns: repeat(2, 1fr); }
 
@@ -538,7 +537,6 @@ footer strong {
   .music-grid { grid-template-columns: 1fr; }
   .song-card { max-width: 360px; width: 100%; margin: auto; }
   .hero-description { font-size: 14px; }
-  .hero-actions { align-items: stretch; }
 }
 </style>
 </head>
@@ -562,66 +560,72 @@ footer strong {
 </header>
 
 <main>
-  <section class="hero" id="home">
-    <div class="container">
-      <div class="hero-content">
-        <div class="hero-kicker">OFFICIAL ARTIST WEBSITE</div>
+<section class="hero" id="home">
+  <div class="container">
+    <div class="hero-content">
 
-        <h1>میثم <span>مردانی</span></h1>
+      <div class="hero-kicker">OFFICIAL ARTIST WEBSITE</div>
 
-        <div class="english-name">MEYSAM MARDANI</div>
-
-        <p class="hero-description">
-          دنیایی از موسیقی، احساس و هنر.
-          به صفحه رسمی میثم مردانی خوش آمدید؛
-          جایی برای شنیدن آثار و همراه شدن با موسیقی.
-        </p>
-
-        <div class="hero-actions">
-          <a class="primary-button" href="#music">▶ شنیدن آثار</a>
-          <a class="outline-button" href="#about">درباره هنرمند</a>
-        </div>
-
-        <div class="hero-bottom">MUSIC IS A FEELING</div>
+      <div class="artist-photo">
+        <img src="meysam.jpg" alt="عکس میثم مردانی"
+             onerror="this.style.display='none'">
       </div>
+
+      <h1>میثم <span>مردانی</span></h1>
+
+      <div class="english-name">MEYSAM MARDANI</div>
+
+      <p class="hero-description">
+        دنیایی از موسیقی، احساس و هنر.
+        به صفحه رسمی میثم مردانی خوش آمدید؛
+        جایی برای شنیدن آثار و همراه شدن با موسیقی.
+      </p>
+
+      <div class="hero-actions">
+        <a class="primary-button" href="#music">▶ شنیدن آثار</a>
+        <a class="outline-button" href="#about">درباره هنرمند</a>
+      </div>
+
+      <div class="hero-bottom">MUSIC IS A FEELING</div>
     </div>
-  </section>
+  </div>
+</section>
 
-  <section class="music-section" id="music">
-    <div class="container">
-      <div class="section-heading">
-        <small>THE OFFICIAL COLLECTION</small>
-        <h2>آثار موسیقی</h2>
-        <p>مجموعه‌ای از آهنگ‌های میثم مردانی</p>
-        <div class="section-line"></div>
-      </div>
-
-      <div class="music-grid" id="musicGrid"></div>
+<section class="music-section" id="music">
+  <div class="container">
+    <div class="section-heading">
+      <small>THE OFFICIAL COLLECTION</small>
+      <h2>آثار موسیقی</h2>
+      <p>مجموعه‌ای از آهنگ‌های میثم مردانی</p>
+      <div class="section-line"></div>
     </div>
-  </section>
 
-  <section class="about-section" id="about">
-    <div class="container">
-      <div class="section-heading">
-        <small>ABOUT THE ARTIST</small>
-        <h2>درباره میثم مردانی</h2>
-        <div class="section-line"></div>
-      </div>
+    <div class="music-grid" id="musicGrid"></div>
+  </div>
+</section>
 
-      <div class="about-box">
-        <div class="big-mark">M</div>
-        <h3>میثم مردانی</h3>
-
-        <p>
-          این وب‌سایت فضای رسمی معرفی آثار موسیقی و دنیای هنری
-          میثم مردانی است. موسیقی، زبان احساس و راهی برای
-          به‌اشتراک‌گذاشتن نگاه هنری و فرهنگی است.
-        </p>
-
-        <div class="signature">MEYSAM MARDANI</div>
-      </div>
+<section class="about-section" id="about">
+  <div class="container">
+    <div class="section-heading">
+      <small>ABOUT THE ARTIST</small>
+      <h2>درباره میثم مردانی</h2>
+      <div class="section-line"></div>
     </div>
-  </section>
+
+    <div class="about-box">
+      <div class="big-mark">M</div>
+      <h3>میثم مردانی</h3>
+
+      <p>
+        این وب‌سایت فضای رسمی معرفی آثار موسیقی و دنیای هنری
+        میثم مردانی است. موسیقی، زبان احساس و راهی برای
+        به‌اشتراک‌گذاشتن نگاه هنری و فرهنگی است.
+      </p>
+
+      <div class="signature">MEYSAM MARDANI</div>
+    </div>
+  </div>
+</section>
 </main>
 
 <footer>
@@ -681,7 +685,7 @@ function renderSongs() {
           <small>MEYSAM MARDANI</small>
         </div>
         <img src="${song.cover}" alt="جلد ${song.title}"
-          onerror="this.style.display='none'">
+             onerror="this.style.display='none'">
       </div>
 
       <div class="song-info">
@@ -689,9 +693,8 @@ function renderSongs() {
           <h3>${song.title}</h3>
           <p>اثر میثم مردانی</p>
         </div>
-
         <button class="play-song" data-index="${index}"
-          aria-label="پخش ${song.title}">▶</button>
+                aria-label="پخش ${song.title}">▶</button>
       </div>
     </article>
   `).join("");
@@ -781,6 +784,5 @@ function formatTime(seconds) {
 
 renderSongs();
 </script>
-
 </body>
 </html>
